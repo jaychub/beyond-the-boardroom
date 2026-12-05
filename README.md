@@ -13,3 +13,6 @@ Project origin narratives and acronym expansions live in the bilingual research 
 
 ## Analytics and consent
 GA4 G-QH03BRZX35 direct tag, no GTM container loaded. Shared assets/analytics.js starts only after explicit consent; refusal does not restrict content. Every public content page must include this script. Update privacy before changes. Test accept/decline/revoke in a fresh browser, inspect network and GA4 Realtime. Enhanced measurement settings must be reviewed in GA4 (disable form interactions and site search if unnecessary); verify retention and Google Signals settings. IndexNow key file is public, not an authentication secret. Initial submission of nine URLs accepted HTTP 202 on 2026-12-05; not proof of indexing.
+
+## IndexNow automation
+Deployment-status workflow and manual fallback compare successful Pages deployments, restrict to sitemap URLs, verify live sitemap, key and page bytes before notifying. Shared asset edits notify all affected pages. Removed URLs require HTTP 404/410. Initial nine URLs already accepted HTTP 202 on Dec 5. Workflow source and tests added; automatic event delivery and first live changed-page submission not yet verified. If Pages renders/transforms HTML, byte comparison may fail closed; review rather than bypass. No cron, credentials or paid APIs.
