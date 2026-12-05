@@ -24,9 +24,9 @@ Evolve through feedback and continuous learning.
 
 Strategy: Executive leadership, governance and transformation.
 
-Engineering: QSROS, local-first architecture, interoperability and practical software design.
+Engineering: Quick Service Restaurant Operating System (QSROS), local-first architecture, interoperability and practical software design.
 
-AI: IBX and DbE: experimental cognitive engineering and deterministic verification.
+AI: Intelligence by Exception (IBX) and Decision by Exception (DbE): experimental cognitive engineering and deterministic verification.
 
 Edge: Embedded controllers, industrial IoT and resilient edge systems.
 
@@ -62,9 +62,9 @@ Confronter les affirmations et les résultats aux preuves.
 
 Stratégie: Leadership, gouvernance et transformation.
 
-Ingénierie: QSROS, architecture local-first, interopérabilité et conception logicielle.
+Ingénierie: Quick Service Restaurant Operating System (QSROS), architecture local-first, interopérabilité et conception logicielle.
 
-IA: IBX et DbE : recherche expérimentale en ingénierie cognitive et vérification déterministe.
+IA: Intelligence by Exception (IBX) et Decision by Exception (DbE) : recherche expérimentale en ingénierie cognitive et vérification déterministe.
 
 Edge: Contrôleurs embarqués, IoT industriel et résilience en périphérie.
 
@@ -75,3 +75,7 @@ Business: Entrepreneuriat, économie et opérations.
 Insights: Perspectives sectorielles, débat et partage des connaissances.
 
 El Alaoui, J. C. (2026, 5 décembre). Qu’est-ce que Straneko ? Straneko. https://jaychub.github.io/beyond-the-boardroom/fr/manifeste.html
+
+ Quick Service Restaurant Operating System (QSROS) Origin Born from the founder's practical experience operating a quick-service restaurant, QSROS addresses the mismatch between physical restaurant operations and dependence on remote software services. A restaurant must continue accepting orders, coordinating kitchen work and maintaining operational records even when connectivity fails. Approach The local-first design keeps critical operational data and processing at the restaurant, with cloud services supporting rather than controlling essential workflows. Point of sale, ordering, kitchen coordination and operational controls form the practical context for this architecture. Research questions include offline resilience, reconciliation, device integration and interoperability. Specific performance and availability claims require documented tests. Intelligence by Exception (IBX) Origin IBX emerged from experiments in AI-assisted software engineering during 2026, investigating whether smaller local models and structured computational analysis could reduce unnecessary dependence on expensive frontier models. Cognitive Compiler work in September and October 2026 explored this direction. Meaning Use the least resource-intensive intelligence capable of resolving a problem reliably. Local models, deterministic tools and evidence construction handle routine work; more capable models are invoked when local capability or verification is insufficient. This is an experimental research proposition, not a demonstrated universal breakthrough. Decision by Exception (DbE) Origin and meaning DbE complements IBX through explicit decision boundaries: when should a system proceed, retry, abstain or escalate? It grew from the need to govern autonomous execution using evidence and validation rather than relying on model confidence alone. Exact first conception dates remain under historical review. IBX concerns allocation of intelligence; DbE concerns decisions and escalation. The Cognitive Compiler investigates their combined implementation through structured analysis, bounded repair attempts and independent verification. Experimental results and failures will be documented separately, with limitations. 
+
+ Quick Service Restaurant Operating System (QSROS) Origine Né de l'expérience concrète du fondateur dans l'exploitation d'un restaurant rapide, QSROS répond au décalage entre les opérations physiques et la dépendance aux services logiciels distants. Un restaurant doit pouvoir accepter les commandes, coordonner la cuisine et conserver ses données opérationnelles malgré une panne de connexion. Approche Une architecture local-first conserve les traitements et les données critiques sur site. Le cloud complète les fonctions essentielles sans les contrôler. La caisse, les commandes, la coordination de la cuisine et les contrôles opérationnels constituent le contexte de cette architecture. Les axes de recherche comprennent la résilience hors ligne, la réconciliation et l'interopérabilité. Les performances doivent être étayées par des tests documentés. Intelligence by Exception (IBX) — Intelligence par exception Origine IBX est issu d'expérimentations en ingénierie logicielle assistée par IA en 2026, visant à déterminer si de petits modèles locaux et des analyses structurées peuvent réduire le recours inutile aux grands modèles. Les travaux sur le Cognitive Compiler de septembre et octobre 2026 ont exploré cette piste. Signification Mobiliser l'intelligence la moins coûteuse en ressources capable de résoudre un problème de façon fiable. Les modèles locaux, outils déterministes et mécanismes de construction de preuves traitent les tâches courantes ; les modèles plus puissants interviennent lorsque les capacités locales ou la vérification sont insuffisantes. Il s'agit d'une proposition de recherche expérimentale, non d'une percée universelle démontrée. Decision by Exception (DbE) — Décision par exception Origine et signification DbE complète IBX en définissant des conditions explicites de décision : poursuivre, réessayer, s'abstenir ou escalader. Cette démarche découle du besoin de gouverner l'exécution autonome par des preuves et des validations plutôt que par la seule confiance d'un modèle. Les dates exactes de conception initiale restent à établir. IBX concerne l'allocation de l'intelligence ; DbE concerne les décisions et l'escalade. Le Cognitive Compiler explore leur mise en œuvre conjointe par l'analyse structurée, les tentatives de réparation bornées et la vérification indépendante. Les résultats expérimentaux et les échecs seront documentés séparément, avec leurs limites. 

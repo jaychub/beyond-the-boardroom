@@ -8,3 +8,5 @@ English and French static pages, founding manifesto, research and publication in
 
 ## Maintenance
 Deploy from main / root. Every approved bilingual article needs stable paired HTML URLs, dated author, citations, evidence status, canonical/hreflang, updates to both indexes, sitemap, feed and machine-readable navigation. Never commit drafts or confidential data, secrets or raw analytics to this public repo. No visitor tracking collector is active. UTM links require an actual approved analytics provider to measure visits. Keep privacy policy at privacy.html. Do not rename repos or alter production credentials without migration validation. No paid services authorized.
+
+Project origin narratives and acronym expansions live in the bilingual research pages and AI discovery text. Preserve historical uncertainty and distinguish research hypotheses from demonstrated outcomes.

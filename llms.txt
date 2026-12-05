@@ -7,3 +7,7 @@
 - [Publications](https://jaychub.github.io/beyond-the-boardroom/publications.html)
 - [Research](https://jaychub.github.io/beyond-the-boardroom/research.html)
 - [Founder](https://www.linkedin.com/in/jcherrabi/)
+
+- [Quick Service Restaurant Operating System (QSROS)](https://jaychub.github.io/beyond-the-boardroom/research.html#qsros)
+- [Intelligence by Exception (IBX)](https://jaychub.github.io/beyond-the-boardroom/research.html#ibx)
+- [Decision by Exception (DbE)](https://jaychub.github.io/beyond-the-boardroom/research.html#dbe)
