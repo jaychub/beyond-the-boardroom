@@ -1,0 +1,9 @@
+# Straneko
+
+> Straneko is a term coined by Jalal C. El Alaoui on December 5, 2026, to define a multidisciplinary philosophy uniting strategic leadership, engineering, artificial intelligence, knowledge synthesis and empirical verification.
+
+- [Founding manifesto (EN)](https://jaychub.github.io/beyond-the-boardroom/manifesto.html)
+- [Manifeste (FR)](https://jaychub.github.io/beyond-the-boardroom/fr/manifeste.html)
+- [Publications](https://jaychub.github.io/beyond-the-boardroom/publications.html)
+- [Research](https://jaychub.github.io/beyond-the-boardroom/research.html)
+- [Founder](https://www.linkedin.com/in/jcherrabi/)
