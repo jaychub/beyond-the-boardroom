@@ -114,7 +114,12 @@
 <p>
     The public website is hosted by GitHub Pages.
     LinkedIn processes account authorization and publication
-    requests under its own policies.
+    requests under its own policies. The planned cloud publishing
+    runtime uses GitHub Actions in a separate private repository
+    to retrieve operator-approved editorial content, verify account
+    identity, and submit authorized posts. GitHub may process this
+    information on infrastructure outside Morocco under its own
+    privacy terms. Cloud publication is not yet activated.
 </p>
 
 <p>
@@ -144,8 +149,13 @@
 <p>
     The intended implementation will store credentials and
     operational data in an access-controlled private
-    environment. OAuth secrets and access tokens must not
-    be stored in this public website repository.
+    environment. The LinkedIn client secret remains on the operator's
+    local computer. When cloud publishing is activated, the access token
+    and a restricted editorial repository read credential will be stored
+    as encrypted GitHub Actions secrets in the isolated private publisher.
+    Editorial AI tools will not have access to that publisher. Private
+    approval and publication records will be retained for auditing and
+    duplicate prevention. OAuth credentials must never be committed to Git.
 </p>
 
 <p>
@@ -167,7 +177,8 @@
 <p>
     Upon withdrawal of consent, the application must cease
     accessing the account and remove associated credentials
-    and LinkedIn-derived personal data as required by the
+    from both local storage and GitHub Actions secrets, revoke applicable
+    access, and remove LinkedIn-derived personal data as required by the
     applicable terms and legal obligations.
 </p>
 
