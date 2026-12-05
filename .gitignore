@@ -1,0 +1,11 @@
+.env
+.env.*
+*.pem
+*.key
+*.token
+credentials.json
+secrets/
+node_modules/
+*.sqlite
+*.sqlite3
+*.db
