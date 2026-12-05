@@ -92,98 +92,20 @@ The objective is actionable business intelligence grounded in real telemetry, no
 
 
 
-Intelligence by Exception (IBX)
 
-Origin and motivation
+## Research authorship records
+Intelligence by Exception (IBX) — Jalal C. El Alaoui. Public definition v1.0, 2026-12-05 (not first conception date).
+Intelligence by Exception is a conceptual research framework exploring the deliberate allocation of intelligence according to the nature, complexity, uncertainty and consequences of a problem. Its central hypothesis is that the effectiveness of an intelligent system depends not only on its reasoning capabilities, but also on its ability to determine when and where those capabilities should be mobilized.
+https://jaychub.github.io/beyond-the-boardroom/research/ibx.html
 
-IBX emerged from the founder's investigation into AI-assisted software engineering and the economics of repeatedly invoking powerful frontier models. Its intellectual inspiration is the way an effective enterprise distributes expertise and responsibility: routine work belongs with empowered specialists and tools, while exceptional problems receive the attention of more capable decision-makers.
+Decision by Exception (DbE) — Jalal C. El Alaoui. Public definition v1.0, 2026-12-05 (not first conception date).
+Decision by Exception is a conceptual research framework exploring the distribution of decision-making authority within governed systems. Its central hypothesis is that effective governance requires a deliberate distinction between decisions that can be resolved within delegated authority and exceptional decisions requiring higher-level judgment.
+https://jaychub.github.io/beyond-the-boardroom/research/dbe.html
 
-IBX proposes allocating the least resource-intensive intelligence capable of solving a task reliably. Deterministic tools, structured analysis, local models and specialized workers perform suitable tasks, with more capable models invoked according to complexity, uncertainty and evidence. The Cognitive Compiler is an experimental research vehicle for this approach, together with Decision by Exception (DbE). The intended benefits include reduced redundant research, context and token consumption, without compromising correctness. These benefits must be measured, not assumed.
+Intelligence by Exception (IBX) — Jalal C. El Alaoui. Public definition v1.0, 2026-12-05 (not first conception date).
+Intelligence by Exception (intelligence par exception) est un cadre conceptuel de recherche qui explore l’allocation raisonnée de l’intelligence en fonction de la nature, de la complexité, de l’incertitude et des conséquences d’un problème. Son hypothèse centrale est que l’efficacité d’un système intelligent dépend non seulement de ses capacités de raisonnement, mais aussi de sa capacité à déterminer quand et où les mobiliser.
+https://jaychub.github.io/beyond-the-boardroom/fr/recherche/ibx.html
 
-
-
-Decision by Exception (DbE)
-
-Origin: the enterprise as a model of distributed decision-making
-
-DbE draws on the founder's executive management experience and the organizational principle that effective companies delegate work and decision authority. Workers execute tasks; managers coordinate and resolve exceptions within their remit; directors resolve cross-functional or higher-impact issues; a CEO addresses consequential decisions requiring executive authority; a board provides governance and decisions reserved to it. Administrators, control functions and independent verification services provide trusted records, policies and checks across levels. These are functional analogies, not a claim that all companies share one hierarchy.
-
-A CEO is not expected to investigate every operational issue from scratch. Teams construct a decision dossier containing the problem, constraints, facts, evidence, attempted approaches, test results, alternatives, trade-offs, unresolved questions and the precise decision required. Higher levels review and challenge that dossier, request targeted additional work if necessary and decide within their authority. Each level is empowered to resolve what it can, rather than mechanically forwarding every problem.
-
-Translating organization into AI architecture
-
-Enterprise role | Computational responsibility | 
-
-Workers and specialists | Bounded execution, research, deterministic tools, local models and evidence collection. | 
-
-Managers | Coordinate workers, validate completeness, resolve local exceptions and delegate targeted tasks. | 
-
-Directors | Integrate cross-domain findings, evaluate trade-offs and resolve complex exceptions. | 
-
-CEO | Frontier-level reasoning for hard decisions that exceed lower-level capability or authority. | 
-
-Board / governance | Reserved decisions, strategic constraints, risk oversight and human authorization where required. | 
-
-Administration, oracle and control | Trusted records, policy checks, deterministic tests and independent verification; cross-cutting rather than merely another model tier. | 
-
-The decision dossier and recursive escalation
-
-Every level receives a bounded mandate and the information required to act. It records evidence and provenance, attempts, failures, verification results, remaining uncertainty and candidate solutions. If escalation is warranted, the next level receives a concise, structured dossier with references to underlying artifacts, not an indiscriminate dump of all context. It may resolve the exception, request targeted research, delegate execution or escalate further. The decision travels back down for execution and independent verification; failed checks reopen the appropriate exception. The same protocol applies recursively at every level.
-
-DbE is about where decision authority resides and when escalation is justified; IBX is about allocating computational intelligence. The objective is to avoid repeatedly paying a frontier model to reconstruct knowledge already established below it. Compression must preserve material evidence and uncertainty, and higher levels must be able to retrieve original artifacts. The Cognitive Compiler investigates whether this organization can deliver reliable decisions with less redundant work and lower token consumption. Exact first conception dates and quantitative outcomes remain subject to evidence review.
-
-Quick Service Restaurant Operating System (QSROS)
-
-Origine : de l'investissement à la réalité opérationnelle
-
-QSROS a été conçu à partir de l'expérience du fondateur en direction technologique et en entrepreneuriat dans la restauration, pour les investisseurs, propriétaires, franchiseurs, franchisés, directeurs, managers et opérateurs. Un restaurant ne se réduit pas à une caisse : c'est un environnement économique et productif interconnecté. L'ambition est de créer un système d'exploitation reliant les décisions stratégiques et financières aux opérations réelles, plutôt qu'une collection d'applications cloisonnées.
-
-La vision du système d'exploitation
-
-QSROS rassemble commerce, commandes, paiements, production en cuisine, personnel, stocks, équipements, automatisation des friteuses et fours, capteurs, IoT industriel, télémétrie énergétique et matérielle, affectation des écrans de menus, menus dynamiques, promotions et intégrations des plateformes de livraison. Un cœur opérationnel local-first vise à préserver les fonctions critiques en cas de coupure de connexion ; le cloud soutient le pilotage consolidé.
-
-Les événements et mesures opérationnels en temps réel doivent relier la production physique aux performances commerciales et financières. L'investisseur peut évaluer la rentabilité de son investissement ; le propriétaire, ses coûts ; le franchiseur, les standards du réseau ; le franchisé, la performance de son site ; le manager et l'opérateur, l'état de la production et des équipements. La rentabilité d'un produit devrait par exemple être analysée avec les coûts matières, les pertes, l'utilisation des équipements, l'énergie et les commissions de livraison, lorsque les mesures fiables sont disponibles.
-
-L'objectif est une intelligence décisionnelle fondée sur la télémétrie réelle, au-delà des rapports transactionnels. Il s'agit de l'architecture cible : chaque intégration, automatisation et performance doit être évaluée séparément. Toutes les fonctionnalités envisagées ne sont pas présentées comme déployées ou validées.
-
-
-
-Intelligence by Exception (IBX) — Intelligence par exception
-
-Origine et motivation
-
-IBX est issu des recherches du fondateur sur l'ingénierie logicielle assistée par IA et le coût du recours répété aux modèles les plus puissants. Son inspiration intellectuelle est le fonctionnement d'une entreprise efficace : elle répartit expertise et responsabilités, confie les tâches courantes à des spécialistes autonomes et réserve les problèmes exceptionnels aux décideurs compétents.
-
-IBX propose de mobiliser l'intelligence la moins coûteuse en ressources capable de résoudre une tâche de manière fiable. Outils déterministes, analyses structurées, modèles locaux et agents spécialisés exécutent les tâches adaptées à leurs capacités ; les modèles plus puissants interviennent selon la complexité, l'incertitude et les preuves disponibles. Le Cognitive Compiler constitue un support de recherche expérimentale pour cette approche, associée à Decision by Exception (DbE). Les bénéfices recherchés — réduction des recherches redondantes, du contexte et des tokens sans dégrader la justesse — doivent être mesurés et non présumés.
-
-
-
-Decision by Exception (DbE) — Décision par exception
-
-Origine : l'entreprise comme modèle de décision distribuée
-
-DbE s'inspire de l'expérience du fondateur en direction d'entreprise et du principe de délégation des tâches et du pouvoir de décision. Les collaborateurs exécutent ; les managers coordonnent et résolvent les exceptions relevant de leur périmètre ; les directeurs arbitrent les sujets transverses ou complexes ; le directeur général traite les décisions nécessitant son autorité ; le conseil d'administration assure la gouvernance et les décisions qui lui sont réservées. Les fonctions administratives, de contrôle et de vérification indépendante fournissent des référentiels fiables, des règles et des contrôles à tous les niveaux. Il s'agit d'une analogie fonctionnelle, non d'une hiérarchie universelle.
-
-Un directeur général n'est pas censé reprendre chaque investigation opérationnelle depuis zéro. Les équipes constituent un dossier décisionnel : problème, contraintes, faits, preuves, tentatives, résultats des tests, alternatives, compromis, questions non résolues et décision attendue. Le niveau supérieur examine et challenge ce dossier, demande au besoin des investigations ciblées et décide dans son périmètre. Chaque niveau est habilité à résoudre ce qu'il peut, plutôt que de transmettre mécaniquement chaque difficulté.
-
-Transposition à l'architecture IA
-
-Rôle dans l'entreprise | Responsabilité computationnelle | 
-
-Collaborateurs et spécialistes | Exécution bornée, recherche, outils déterministes, modèles locaux et collecte de preuves. | 
-
-Managers | Coordination, contrôle de complétude, résolution des exceptions locales et délégation ciblée. | 
-
-Directeurs | Synthèse transverse, analyse des compromis et résolution des exceptions complexes. | 
-
-Direction générale | Raisonnement des modèles les plus puissants pour les décisions dépassant les capacités ou l'autorité inférieures. | 
-
-Conseil / gouvernance | Décisions réservées, contraintes stratégiques, supervision des risques et autorisation humaine lorsque nécessaire. | 
-
-Administration, oracle et contrôle | Référentiels fiables, règles, tests déterministes et vérification indépendante, de façon transverse. | 
-
-Le dossier décisionnel et l'escalade récursive
-
-Chaque niveau reçoit un mandat borné et les informations nécessaires. Il consigne les preuves et leur provenance, tentatives, échecs, résultats de vérification, incertitudes et solutions possibles. Si une escalade est justifiée, le niveau suivant reçoit un dossier synthétique et structuré, avec références aux éléments sources, plutôt qu'un déversement indiscriminé de tout le contexte. Il peut résoudre l'exception, demander une recherche ciblée, déléguer l'exécution ou escalader à son tour. La décision redescend pour exécution et vérification indépendante ; un contrôle en échec rouvre l'exception au niveau approprié. Le même protocole s'applique récursivement.
-
-DbE détermine où se situe l'autorité décisionnelle et quand l'escalade est justifiée ; IBX alloue l'intelligence computationnelle. L'objectif est d'éviter de payer à répétition un modèle de pointe pour reconstituer des connaissances déjà établies. La compression doit préserver les preuves essentielles et les incertitudes ; les niveaux supérieurs doivent pouvoir retrouver les éléments originaux. Le Cognitive Compiler explore la possibilité d'obtenir des décisions fiables avec moins de travail redondant et de tokens. Les dates exactes de conception initiale et les résultats quantitatifs restent à documenter.
+Decision by Exception (DbE) — Jalal C. El Alaoui. Public definition v1.0, 2026-12-05 (not first conception date).
+Decision by Exception (décision par exception) est un cadre conceptuel de recherche qui explore la répartition du pouvoir de décision au sein de systèmes gouvernés. Son hypothèse centrale est qu’une gouvernance efficace distingue les décisions relevant d’une autorité déléguée des décisions exceptionnelles nécessitant un arbitrage de niveau supérieur.
+https://jaychub.github.io/beyond-the-boardroom/fr/recherche/dbe.html

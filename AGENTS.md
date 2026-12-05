@@ -1,2 +1,4 @@
 # Straneko public-site operating rules
 Only approved public content. Never stage unapproved drafts even on public branches. Preserve bilingual parity, founder attribution, original dated definition, stable URLs, evidence and references. Do not claim worldwide priority, trademark clearance, indexed status, analytics or live publications without evidence. No credentials, private analytics or proprietary material. Update sitemap, feed, llms navigation, metadata and README when publishing approved articles. Maintain accessibility and reduced-motion controls. Do not modify production publisher.
+
+IBX and DbE: publish only approved high-level definitions; no further architectural or algorithmic disclosure without IP review. Attribute the specific frameworks to Jalal C. El Alaoui; distinguish publication date, conception evidence and legal protection. Never assert worldwide priority or registration without evidence.

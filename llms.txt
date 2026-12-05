@@ -9,5 +9,12 @@
 - [Founder](https://www.linkedin.com/in/jcherrabi/)
 
 - [Quick Service Restaurant Operating System (QSROS)](https://jaychub.github.io/beyond-the-boardroom/research.html#qsros)
-- [Intelligence by Exception (IBX)](https://jaychub.github.io/beyond-the-boardroom/research.html#ibx)
-- [Decision by Exception (DbE)](https://jaychub.github.io/beyond-the-boardroom/research.html#dbe)
+- [Intelligence by Exception (IBX)](https://jaychub.github.io/beyond-the-boardroom/research/ibx.html)
+- [Decision by Exception (DbE)](https://jaychub.github.io/beyond-the-boardroom/research/dbe.html)
+
+- [intellectual-property.html](https://jaychub.github.io/beyond-the-boardroom/intellectual-property.html)
+- [research/ibx.html](https://jaychub.github.io/beyond-the-boardroom/research/ibx.html)
+- [research/dbe.html](https://jaychub.github.io/beyond-the-boardroom/research/dbe.html)
+- [fr/propriete-intellectuelle.html](https://jaychub.github.io/beyond-the-boardroom/fr/propriete-intellectuelle.html)
+- [fr/recherche/ibx.html](https://jaychub.github.io/beyond-the-boardroom/fr/recherche/ibx.html)
+- [fr/recherche/dbe.html](https://jaychub.github.io/beyond-the-boardroom/fr/recherche/dbe.html)
