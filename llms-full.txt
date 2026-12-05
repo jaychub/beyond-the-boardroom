@@ -1,0 +1,77 @@
+# Straneko — founding record, 2026-12-05
+
+## What is Straneko?
+
+Straneko is a term coined by Jalal C. El Alaoui on December 5, 2026, to define a multidisciplinary philosophy uniting strategic leadership, engineering, artificial intelligence, knowledge synthesis and empirical verification.
+
+Strategy and execution belong together. Leadership benefits from technical understanding; intelligence must be grounded in evidence; innovation becomes meaningful when ideas produce practical, measurable outcomes.
+
+Introduced in Morocco on December 5, 2026, Straneko names this particular philosophy and independent professional initiative. The founding record documents its intended meaning, not a claim of worldwide priority, trademark registration or scientific recognition. Its origins lie in the founder’s work across executive technology leadership, software architecture, embedded systems, entrepreneurship and experimental AI research.
+
+AI is both a research subject and a tool for augmenting human reasoning, exploring alternatives, synthesizing knowledge and accelerating engineering. Straneko does not equate fluent output with truth or replace human accountability. Experiments, evidence, reproducible evaluation and explicit uncertainty remain essential.
+
+Understand the problem before prescribing a solution.
+
+Challenge assumptions, including our own.
+
+Connect knowledge across disciplines.
+
+Engineer practical solutions within real constraints.
+
+Verify claims and results against evidence.
+
+Evolve through feedback and continuous learning.
+
+Strategy: Executive leadership, governance and transformation.
+
+Engineering: QSROS, local-first architecture, interoperability and practical software design.
+
+AI: IBX and DbE: experimental cognitive engineering and deterministic verification.
+
+Edge: Embedded controllers, industrial IoT and resilient edge systems.
+
+Labs: Hypotheses, experiments, prototypes and validation.
+
+Business: Entrepreneurship, economics and real-world operations.
+
+Insights: Industry perspectives, debate and knowledge sharing.
+
+El Alaoui, J. C. (2026, December 5). What is Straneko? Straneko. https://jaychub.github.io/beyond-the-boardroom/manifesto.html
+
+## Qu’est-ce que Straneko ?
+
+Straneko est un terme créé par Jalal C. El Alaoui le 5 décembre 2026 pour définir une philosophie pluridisciplinaire réunissant le leadership stratégique, l’ingénierie, l’intelligence artificielle, la synthèse des connaissances et la vérification empirique.
+
+La stratégie et l’exécution sont indissociables. Le leadership s’enrichit de la maîtrise technique ; l’intelligence doit s’appuyer sur des preuves ; l’innovation prend tout son sens lorsque les idées produisent des résultats concrets et mesurables.
+
+Introduit au Maroc le 5 décembre 2026, Straneko désigne cette philosophie et cette initiative professionnelle indépendante. Ce document fondateur en précise le sens, sans revendiquer une antériorité mondiale, une marque enregistrée ni une reconnaissance scientifique. Il trouve son origine dans les travaux du fondateur en direction technologique, architecture logicielle, systèmes embarqués, entrepreneuriat et recherche expérimentale en IA.
+
+L’IA est à la fois un objet de recherche et un outil pour augmenter le raisonnement humain, explorer des alternatives, synthétiser les connaissances et accélérer l’ingénierie. Straneko ne confond pas la fluidité d’une réponse avec la vérité et ne délègue pas la responsabilité humaine. L’expérimentation, les preuves, l’évaluation reproductible et l’expression des incertitudes restent essentielles.
+
+Comprendre le problème avant de proposer une solution.
+
+Questionner les hypothèses, y compris les nôtres.
+
+Relier les connaissances entre disciplines.
+
+Concevoir des solutions pratiques dans les contraintes réelles.
+
+Confronter les affirmations et les résultats aux preuves.
+
+Évoluer grâce aux retours et à l’apprentissage continu.
+
+Stratégie: Leadership, gouvernance et transformation.
+
+Ingénierie: QSROS, architecture local-first, interopérabilité et conception logicielle.
+
+IA: IBX et DbE : recherche expérimentale en ingénierie cognitive et vérification déterministe.
+
+Edge: Contrôleurs embarqués, IoT industriel et résilience en périphérie.
+
+Labs: Hypothèses, expériences, prototypes et validation.
+
+Business: Entrepreneuriat, économie et opérations.
+
+Insights: Perspectives sectorielles, débat et partage des connaissances.
+
+El Alaoui, J. C. (2026, 5 décembre). Qu’est-ce que Straneko ? Straneko. https://jaychub.github.io/beyond-the-boardroom/fr/manifeste.html
