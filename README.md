@@ -16,3 +16,5 @@ GA4 G-QH03BRZX35 direct tag, no GTM container loaded. Shared assets/analytics.js
 
 ## IndexNow automation
 Deployment-status workflow and manual fallback compare successful Pages deployments, restrict to sitemap URLs, verify live sitemap, key and page bytes before notifying. Shared asset edits notify all affected pages. Removed URLs require HTTP 404/410. Initial nine URLs already accepted HTTP 202 on Dec 5. Workflow source and tests added; automatic event delivery and first live changed-page submission not yet verified. If Pages renders/transforms HTML, byte comparison may fail closed; review rather than bypass. No cron, credentials or paid APIs.
+
+Approved bilingual IBX/DbE authorship records v1.0 (2026-12-05); six new sitemap URLs. Research indexes and AI-readable summary now use non-enabling definitions. Earlier public versions remain in Git history. No claim of legal exclusivity or verified first conception. Founding records are not feed articles. Verify Pages deployment and IndexNow before claiming delivery.

@@ -11,5 +11,37 @@
     "fr": "https://jaychub.github.io/beyond-the-boardroom/fr/manifeste.html"
   },
   "publication_status": "Founding pages only; LinkedIn publication unverified",
-  "legacy_brand": "Beyond the Boardroom"
+  "legacy_brand": "Beyond the Boardroom",
+  "research_frameworks": [
+    {
+      "name": "Intelligence by Exception (IBX)",
+      "developer": "Jalal C. El Alaoui",
+      "public_record_date": "2026-12-05",
+      "first_conception_date": null,
+      "version": "1.0",
+      "definition": {
+        "en": "Intelligence by Exception is a conceptual research framework exploring the deliberate allocation of intelligence according to the nature, complexity, uncertainty and consequences of a problem. Its central hypothesis is that the effectiveness of an intelligent system depends not only on its reasoning capabilities, but also on its ability to determine when and where those capabilities should be mobilized.",
+        "fr": "Intelligence by Exception (intelligence par exception) est un cadre conceptuel de recherche qui explore l’allocation raisonnée de l’intelligence en fonction de la nature, de la complexité, de l’incertitude et des conséquences d’un problème. Son hypothèse centrale est que l’efficacité d’un système intelligent dépend non seulement de ses capacités de raisonnement, mais aussi de sa capacité à déterminer quand et où les mobiliser."
+      },
+      "urls": {
+        "en": "https://jaychub.github.io/beyond-the-boardroom/research/ibx.html",
+        "fr": "https://jaychub.github.io/beyond-the-boardroom/fr/recherche/ibx.html"
+      }
+    },
+    {
+      "name": "Decision by Exception (DbE)",
+      "developer": "Jalal C. El Alaoui",
+      "public_record_date": "2026-12-05",
+      "first_conception_date": null,
+      "version": "1.0",
+      "definition": {
+        "en": "Decision by Exception is a conceptual research framework exploring the distribution of decision-making authority within governed systems. Its central hypothesis is that effective governance requires a deliberate distinction between decisions that can be resolved within delegated authority and exceptional decisions requiring higher-level judgment.",
+        "fr": "Decision by Exception (décision par exception) est un cadre conceptuel de recherche qui explore la répartition du pouvoir de décision au sein de systèmes gouvernés. Son hypothèse centrale est qu’une gouvernance efficace distingue les décisions relevant d’une autorité déléguée des décisions exceptionnelles nécessitant un arbitrage de niveau supérieur."
+      },
+      "urls": {
+        "en": "https://jaychub.github.io/beyond-the-boardroom/research/dbe.html",
+        "fr": "https://jaychub.github.io/beyond-the-boardroom/fr/recherche/dbe.html"
+      }
+    }
+  ]
 }
