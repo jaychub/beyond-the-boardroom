@@ -2,15 +2,15 @@
 import os, json, subprocess, urllib.request, urllib.parse, urllib.error
 import xml.etree.ElementTree as ET
 from pathlib import Path
-BASE="https://jaychub.github.io/beyond-the-boardroom/"
+BASE="https://straneko.com/"
 KEY="688669f6630240ff9f42a1a588f8a51c"
 def git(*args):
     return subprocess.check_output(["git",*args],text=True).strip()
-def sitemap(raw):
+def sitemap(raw, base=BASE):
     urls=set()
     for n in ET.fromstring(raw).findall(".//{*}loc"):
         url=n.text or ""
-        if not url.startswith(BASE): raise ValueError("URL outside website")
+        if not url.startswith(base): raise ValueError("URL outside website")
         p=urllib.parse.urlsplit(url)
         if p.query or p.fragment or "%" in p.path or ".." in p.path.split("/"): raise ValueError("Unsafe URL")
         urls.add(url)
@@ -46,7 +46,12 @@ def main():
     current,previous=deployed()
     new=sitemap(git("show",current+":sitemap.xml"))
     if not previous: print("No previous deployment; initial sitemap already submitted. Skipping.");return
-    old=sitemap(git("show",previous+":sitemap.xml"))
+    old_raw=git("show",previous+":sitemap.xml")
+    legacy="https://jaychub.github.io/beyond-the-boardroom/"
+    try: old=sitemap(old_raw)
+    except ValueError:
+        sitemap(old_raw,legacy)
+        old=set()
     paths=set(git("diff","--name-only",previous,current).splitlines())
     urls=changed_urls(old,new,paths)
     if not urls: print("No changed public pages.");return
@@ -61,7 +66,7 @@ def main():
             except urllib.error.HTTPError as e:
                 if e.code not in (404,410): raise
             else: raise ValueError("Removed page still served: "+u)
-    payload={"host":"jaychub.github.io","key":KEY,"keyLocation":BASE+KEY+".txt","urlList":urls}
+    payload={"host":"straneko.com","key":KEY,"keyLocation":BASE+KEY+".txt","urlList":urls}
     req=urllib.request.Request("https://api.indexnow.org/indexnow",data=json.dumps(payload).encode(),headers={"Content-Type":"application/json"},method="POST")
     with urllib.request.urlopen(req,timeout=30) as r:
         if r.status not in (200,202): raise ValueError("Unexpected response")

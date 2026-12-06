@@ -1,7 +1,7 @@
 (()=>{"use strict";
 const ID="G-QH03BRZX35",KEY="straneko.analytics.v1",TTL=180*86400000,fr=document.documentElement.lang==="fr";
 const tr=fr?{title:"Mesure d’audience facultative",body:"Autorisez Google Analytics pour nous aider à comprendre la lecture et les visites. Aucun suivi Google avant votre accord.",yes:"Accepter la mesure",no:"Refuser",settings:"Préférences de mesure",privacy:"Confidentialité"}:{title:"Optional audience analytics",body:"Allow Google Analytics to help us understand reading and visits. No Google tracking before your consent.",yes:"Accept analytics",no:"Decline",settings:"Analytics preferences",privacy:"Privacy"};
-let active=false,choice=null;const prefix="/beyond-the-boardroom/";
+let active=false,choice=null;const prefix=location.hostname==="jaychub.github.io"?"/beyond-the-boardroom/":"/";
 try{const v=JSON.parse(localStorage.getItem(KEY));if(v&&["yes","no"].includes(v.choice)&&Date.now()-v.at<TTL&&Date.now()>=v.at)choice=v.choice}catch{}
 function cleanURL(raw){try{const u=new URL(raw,location.href);u.hash="";const keep=new URLSearchParams();for(const k of ["utm_source","utm_medium","utm_campaign","utm_content","utm_term"]){const v=u.searchParams.get(k);if(v&&/^[A-Za-z0-9_.-]{1,100}$/.test(v))keep.set(k,v)}u.search=keep.toString();return u.origin+u.pathname+u.search}catch{return location.origin+location.pathname}}
 function track(name,params={}){if(active&&choice==="yes")window.gtag("event",name,params)}
