@@ -2,19 +2,19 @@
 
 > Straneko is a term coined by Jalal C. El Alaoui on December 5, 2026, to define a multidisciplinary philosophy uniting strategic leadership, engineering, artificial intelligence, knowledge synthesis and empirical verification.
 
-- [Founding manifesto (EN)](https://jaychub.github.io/beyond-the-boardroom/manifesto.html)
-- [Manifeste (FR)](https://jaychub.github.io/beyond-the-boardroom/fr/manifeste.html)
-- [Publications](https://jaychub.github.io/beyond-the-boardroom/publications.html)
-- [Research](https://jaychub.github.io/beyond-the-boardroom/research.html)
+- [Founding manifesto (EN)](https://straneko.com/manifesto.html)
+- [Manifeste (FR)](https://straneko.com/fr/manifeste.html)
+- [Publications](https://straneko.com/publications.html)
+- [Research](https://straneko.com/research.html)
 - [Founder](https://www.linkedin.com/in/jcherrabi/)
 
-- [Quick Service Restaurant Operating System (QSROS)](https://jaychub.github.io/beyond-the-boardroom/research.html#qsros)
-- [Intelligence by Exception (IBX)](https://jaychub.github.io/beyond-the-boardroom/research/ibx.html)
-- [Decision by Exception (DbE)](https://jaychub.github.io/beyond-the-boardroom/research/dbe.html)
+- [Quick Service Restaurant Operating System (QSROS)](https://straneko.com/research.html#qsros)
+- [Intelligence by Exception (IBX)](https://straneko.com/research/ibx.html)
+- [Decision by Exception (DbE)](https://straneko.com/research/dbe.html)
 
-- [intellectual-property.html](https://jaychub.github.io/beyond-the-boardroom/intellectual-property.html)
-- [research/ibx.html](https://jaychub.github.io/beyond-the-boardroom/research/ibx.html)
-- [research/dbe.html](https://jaychub.github.io/beyond-the-boardroom/research/dbe.html)
-- [fr/propriete-intellectuelle.html](https://jaychub.github.io/beyond-the-boardroom/fr/propriete-intellectuelle.html)
-- [fr/recherche/ibx.html](https://jaychub.github.io/beyond-the-boardroom/fr/recherche/ibx.html)
-- [fr/recherche/dbe.html](https://jaychub.github.io/beyond-the-boardroom/fr/recherche/dbe.html)
+- [intellectual-property.html](https://straneko.com/intellectual-property.html)
+- [research/ibx.html](https://straneko.com/research/ibx.html)
+- [research/dbe.html](https://straneko.com/research/dbe.html)
+- [fr/propriete-intellectuelle.html](https://straneko.com/fr/propriete-intellectuelle.html)
+- [fr/recherche/ibx.html](https://straneko.com/fr/recherche/ibx.html)
+- [fr/recherche/dbe.html](https://straneko.com/fr/recherche/dbe.html)
