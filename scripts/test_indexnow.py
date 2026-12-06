@@ -17,3 +17,6 @@ class Tests(unittest.TestCase):
     def test_legacy_sitemap(self):
         legacy='https://jaychub.github.io/beyond-the-boardroom/'
         self.assertEqual(sitemap('<urlset><url><loc>'+legacy+'</loc></url></urlset>',legacy),{legacy})
+
+    def test_private_host_rejected(self):
+        with self.assertRaises(ValueError):sitemap("<urlset><url><loc>https://intelligence.straneko.com/</loc></url></urlset>")

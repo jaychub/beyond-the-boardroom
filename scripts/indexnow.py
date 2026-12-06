@@ -1,5 +1,5 @@
 """Notify IndexNow only for changed, verified, publicly deployed sitemap pages."""
-import os, json, subprocess, urllib.request, urllib.parse, urllib.error
+import argparse, os, json, subprocess, urllib.request, urllib.parse, urllib.error
 import xml.etree.ElementTree as ET
 from pathlib import Path
 BASE="https://straneko.com/"
@@ -43,17 +43,23 @@ def deployed():
     if current!=git("rev-parse","HEAD"): raise ValueError("Latest main not yet deployed")
     return current,next((s for s in good if s!=current),None)
 def main():
+    parser=argparse.ArgumentParser()
+    parser.add_argument('--bootstrap',action='store_true',help='Explicit full canonical sitemap submission')
+    args=parser.parse_args()
     current,previous=deployed()
     new=sitemap(git("show",current+":sitemap.xml"))
-    if not previous: print("No previous deployment; initial sitemap already submitted. Skipping.");return
-    old_raw=git("show",previous+":sitemap.xml")
-    legacy="https://jaychub.github.io/beyond-the-boardroom/"
-    try: old=sitemap(old_raw)
-    except ValueError:
-        sitemap(old_raw,legacy)
-        old=set()
-    paths=set(git("diff","--name-only",previous,current).splitlines())
-    urls=changed_urls(old,new,paths)
+    if args.bootstrap:
+        urls=sorted(new)
+    else:
+        if not previous: raise ValueError("No previous deployment; explicit bootstrap required")
+        old_raw=git("show",previous+":sitemap.xml")
+        legacy="https://jaychub.github.io/beyond-the-boardroom/"
+        try: old=sitemap(old_raw)
+        except ValueError:
+            sitemap(old_raw,legacy)
+            old=set()
+        paths=set(git("diff","--name-only",previous,current).splitlines())
+        urls=changed_urls(old,new,paths)
     if not urls: print("No changed public pages.");return
     if get(BASE+KEY+".txt").decode().strip()!=KEY: raise ValueError("Public key mismatch")
     if sitemap(get(BASE+"sitemap.xml"))!=new: raise ValueError("Live sitemap differs")
