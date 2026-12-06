@@ -13,3 +13,7 @@ class Tests(unittest.TestCase):
         self.assertEqual(changed_urls({BASE+"old.html"},set(),set()),[BASE+"old.html"])
     def test_scope(self):
         with self.assertRaises(ValueError):sitemap("<urlset><url><loc>https://example.org/</loc></url></urlset>")
+
+    def test_legacy_sitemap(self):
+        legacy='https://jaychub.github.io/beyond-the-boardroom/'
+        self.assertEqual(sitemap('<urlset><url><loc>'+legacy+'</loc></url></urlset>',legacy),{legacy})
