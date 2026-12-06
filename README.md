@@ -1,13 +1,13 @@
 # Straneko — public knowledge website
 
-Founded by Jalal C. El Alaoui, 2026-12-05. Formerly Beyond the Boardroom. Existing GitHub Pages URL retained to preserve OAuth privacy URL and links.
+Founded by Jalal C. El Alaoui, 2026-12-05. Formerly Beyond the Boardroom. Official domain: **straneko.com**. Strategy. Engineering. Intelligence.
 
 https://straneko.com/
 
-English and French static pages, founding manifesto, research and publication indexes, animated SVG identity with pause/reduced-motion, canonical and hreflang metadata, sitemap, optional AI navigation files, identity JSON and Atom feed. Feed intentionally empty until actual publication entries are approved. GitHub Pages project path means robots.txt here is advisory only: crawlers consult the hostname root robots.txt. No guarantee of indexing or AI citations.
+English and French static pages, founding manifesto, research and publication indexes, animated SVG identity with pause/reduced-motion, canonical and hreflang metadata, sitemap, optional AI navigation files, identity JSON and Atom feed. Feed intentionally empty until actual publication entries are approved. The canonical site now uses a domain root, with robots.txt and sitemap.xml at that root. No guarantee of indexing or AI citations.
 
 ## Maintenance
-Deploy from main / root. Every approved bilingual article needs stable paired HTML URLs, dated author, citations, evidence status, canonical/hreflang, updates to both indexes, sitemap, feed and machine-readable navigation. Never commit drafts or confidential data, secrets or raw analytics to this public repo. No visitor tracking collector is active. UTM links require an actual approved analytics provider to measure visits. Keep privacy policy at privacy.html. Do not rename repos or alter production credentials without migration validation. No paid services authorized.
+Deploy from main / root. Every approved bilingual article needs stable paired HTML URLs, dated author, citations, evidence status, canonical/hreflang, updates to both indexes, sitemap, feed and machine-readable navigation. Never commit drafts or confidential data, secrets or raw analytics to this public repo. Optional consent-gated GA4 audience measurement is implemented. UTM links require an actual approved analytics provider to measure visits. Keep privacy policy at privacy.html. Do not rename repos or alter production credentials without migration validation. No paid services authorized.
 
 Project origin narratives and acronym expansions live in the bilingual research pages and AI discovery text. Preserve historical uncertainty and distinguish research hypotheses from demonstrated outcomes.
 
@@ -19,5 +19,28 @@ Deployment-status workflow and manual fallback compare successful Pages deployme
 
 Approved bilingual IBX/DbE authorship records v1.0 (2026-12-05); six new sitemap URLs. Research indexes and AI-readable summary now use non-enabling definitions. Earlier public versions remain in Git history. No claim of legal exclusivity or verified first conception. Founding records are not feed articles. Verify Pages deployment and IndexNow before claiming delivery.
 
-## Domain migration (staged)
-Canonical origin https://straneko.com/; retain original repository and page paths. Atom feed ID retained. Verify domain ownership at GitHub account level before saving custom domain in Pages settings; configure Cloudflare DNS-only records and HTTPS. Confirm all 15 URLs, legacy redirects, consent and indexing before publication. First IndexNow migration submits new URLs only. Keep original verification files. New Search Console property and collector configuration required. No article approved.
+## Official links
+
+| Resource | English | French |
+|---|---|---|
+| Home | [straneko.com](https://straneko.com/) | [Accueil](https://straneko.com/fr/) |
+| Manifesto | [Manifesto](https://straneko.com/manifesto.html) | [Manifeste](https://straneko.com/fr/manifeste.html) |
+| Publications | [Publications](https://straneko.com/publications.html) | [Publications FR](https://straneko.com/fr/publications.html) |
+| Research | [Research](https://straneko.com/research.html) | [Recherche](https://straneko.com/fr/recherche.html) |
+| Authorship | [Intellectual property](https://straneko.com/intellectual-property.html) | [Propriété intellectuelle](https://straneko.com/fr/propriete-intellectuelle.html) |
+| IBX | [Intelligence by Exception](https://straneko.com/research/ibx.html) | [IBX FR](https://straneko.com/fr/recherche/ibx.html) |
+| DbE | [Decision by Exception](https://straneko.com/research/dbe.html) | [DbE FR](https://straneko.com/fr/recherche/dbe.html) |
+
+[Privacy policy](https://straneko.com/privacy.html) · [Sitemap](https://straneko.com/sitemap.xml) · [Atom feed](https://straneko.com/feed.xml) · [Robots](https://straneko.com/robots.txt) · [AI discovery](https://straneko.com/llms.txt) · [Extended research summary](https://straneko.com/llms-full.txt) · [Identity metadata](https://straneko.com/data/identity.json) · [Founder on LinkedIn](https://www.linkedin.com/in/jcherrabi/)
+
+## Hosting, DNS and HTTPS — 2026-12-06
+
+- Registrar: Genious.net; authoritative DNS: Cloudflare Free. Nameservers george.ns.cloudflare.com and yolanda.ns.cloudflare.com.
+- GitHub Pages serves main / root of this repository; CNAME contains straneko.com. Domain ownership verified by founder in GitHub account settings. Keep ownership TXT record.
+- Apex A records: 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153; www CNAME jaychub.github.io. DNS only, not proxied. DNS configuration confirmed by API readback. No additional hosting subscription.
+- Use native GitHub Pages managed Let's Encrypt certificates and automatic renewal; no Certbot or certificate keys in repository. Enable Enforce HTTPS in Pages settings. Actual issuer, expiration, hostname coverage, redirect enforcement and renewal monitoring still require independent verification. [GitHub HTTPS documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/securing-your-github-pages-site-with-https).
+- Domain migration [PR #3](https://github.com/jaychub/beyond-the-boardroom/pull/3), merged b54b9015daa2b00849d563f389349d2b3009d951. All 15 canonical sitemap URLs updated; founder confirmed website and links operational on December 6. Independent HTTP/TLS and redirect checks pending. Legacy origin https://jaychub.github.io/beyond-the-boardroom/ retained as historical reference; do not assume redirects until verified.
+- DNSSEC activation, new search property verification, sitemap submission, consent regression checks and new-host IndexNow acceptance remain pending. Preserve existing Atom feed identity and verification records.
+- Future approved publications use https://straneko.com/ canonical links and signed artwork: Straneko / by Jalal C. El Alaoui. Never publish drafts or claim research validation without evidence.
+
+**Think deeply. Build intelligently. Verify relentlessly.**
