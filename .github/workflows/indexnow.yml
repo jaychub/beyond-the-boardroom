@@ -2,6 +2,14 @@ name: Straneko IndexNow
 on:
   deployment_status:
   workflow_dispatch:
+    inputs:
+      bootstrap:
+        type: boolean
+        default: false
+        description: 'Explicitly submit all verified canonical sitemap pages'
+  push:
+    branches: [main]
+    paths: ['scripts/indexnow-bootstrap.json']
 permissions:
   contents: read
   deployments: read
@@ -10,7 +18,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   notify:
-    if: github.event_name == 'workflow_dispatch' || (github.event.deployment_status.state == 'success' && github.event.deployment.environment == 'github-pages' && github.event.deployment.ref == 'main')
+    if: github.event_name == 'push' || github.event_name == 'workflow_dispatch' || (github.event.deployment_status.state == 'success' && github.event.deployment.environment == 'github-pages' && github.event.deployment.ref == 'main')
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -25,4 +33,16 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           DEPLOYED_SHA: ${{ github.event.deployment.sha }}
-        run: python3 scripts/indexnow.py
+        run: |
+          if [ "${{ github.event_name }}" = push ]; then
+            python3 -c 'import json; assert json.load(open("scripts/indexnow-bootstrap.json")) == {"host":"straneko.com","operation":"bootstrap"}'
+            for delay in 0 15 30 45; do
+              sleep "$delay"
+              if python3 -c 'import sys; sys.path.insert(0,"scripts"); import indexnow; indexnow.deployed()'; then break; fi
+            done
+            python3 scripts/indexnow.py --bootstrap
+          elif [ "${{ inputs.bootstrap }}" = true ]; then
+            python3 scripts/indexnow.py --bootstrap
+          else
+            python3 scripts/indexnow.py
+          fi
