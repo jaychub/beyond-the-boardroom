@@ -47,3 +47,7 @@ Approved bilingual IBX/DbE authorship records v1.0 (2026-12-05); six new sitemap
 
 ## Canonical IndexNow activation
 Explicit bootstrap request submits all current canonical sitemap URLs only after successful latest main Pages deployment, exact public key, live sitemap and page-byte verification. Deployment-status notifications remain incremental. Bootstrap can be explicitly requested via workflow dispatch; push trigger limited to bootstrap request file. No repeated scheduled bulk submissions. IndexNow HTTP acceptance does not prove indexing. Bing Webmaster account registration and reporting require separate Bing authorization.
+
+## Publications — 2026-12-08
+- [When Everyone Has AI, What Makes You Intelligent?](https://straneko.com/articles/when-everyone-has-ai/) (en)
+- [Quand tout le monde dispose de l’IA, qu’est-ce qui vous rend intelligent ?](https://straneko.com/articles/fr/when-everyone-has-ai/) (fr)
