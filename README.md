@@ -51,3 +51,7 @@ Explicit bootstrap request submits all current canonical sitemap URLs only after
 ## Publications — 2026-12-08
 - [When Everyone Has AI, What Makes You Intelligent?](https://straneko.com/articles/when-everyone-has-ai/) (en)
 - [Quand tout le monde dispose de l’IA, qu’est-ce qui vous rend intelligent ?](https://straneko.com/articles/fr/when-everyone-has-ai/) (fr)
+
+## Publications — 2026-12-09
+- [Intelligence: Rent or Equity?](https://straneko.com/articles/intelligence-rent-or-equity/) (en)
+- [Intelligence : louer ou capitaliser ?](https://straneko.com/articles/fr/intelligence-rent-or-equity/) (fr)

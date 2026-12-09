@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" role="img" aria-labelledby="title desc">
+<title id="title">Exemple : travail assisté et transfert différé</title><desc id="desc">Consultation immédiate: 10/12, 5/12. Raisonnement préalable: 9/12, 8/12. Notes fictives sur 12</desc>
+<rect width="720" height="430" rx="18" fill="#101b2b"/>
+<g font-family="system-ui, sans-serif" fill="#eef5f8">
+<text x="36" y="50" font-size="26" font-weight="bold">Exemple : travail assisté et transfert différé</text>
+<text x="36" y="84" font-size="21">Notes fictives sur 12</text>
+<text x="36" y="133" font-size="22">Avec IA</text>
+<text x="36" y="254" font-size="22">Transfert différé</text>
+<text x="36" y="398" font-size="20">STRANEKO · Jalal C. El Alaoui</text></g>
+<g fill="#5ab9e2"><rect x="290" y="110" width="280" height="33" rx="4"/><rect x="290" y="230" width="140" height="33" rx="4"/></g>
+<g fill="#8ce1bc"><rect x="290" y="154" width="252" height="33" rx="4"/><rect x="290" y="274" width="224" height="33" rx="4"/></g>
+<g font-family="system-ui, sans-serif" fill="#eef5f8" font-size="22"><text x="584" y="135">10</text><text x="556" y="179">9</text><text x="444" y="255">5</text><text x="528" y="299">8</text>
+<text x="80" y="350">Consultation immédiate</text><text x="401" y="350">Raisonnement préalable</text></g>
+<circle cx="58" cy="343" r="8" fill="#5ab9e2"/><circle cx="379" cy="343" r="8" fill="#8ce1bc"/>
+</svg>
