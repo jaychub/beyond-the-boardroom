@@ -59,3 +59,7 @@ Explicit bootstrap request submits all current canonical sitemap URLs only after
 ## Publications — 2026-12-30
 - [When AI Knows the Next Step, Why Does It Wait for You?](https://straneko.com/articles/when-ai-knows-the-next-step-why-does-it-wait-for-you/) (en)
 - [Quand l’IA connaît la prochaine étape, pourquoi vous attend-elle ?](https://straneko.com/articles/fr/when-ai-knows-the-next-step-why-does-it-wait-for-you/) (fr)
+
+## Publications — 2026-12-31
+- [Industrializing Unnecessary Work](https://straneko.com/articles/industrializing-unnecessary-work/) (en)
+- [Industrialiser le travail inutile](https://straneko.com/articles/fr/industrializing-unnecessary-work/) (fr)
