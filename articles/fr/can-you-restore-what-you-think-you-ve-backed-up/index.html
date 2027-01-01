@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pouvez-vous restaurer ce que vous pensez avoir sauvegardé ? | Straneko</title>
+<link rel="canonical" href="https://straneko.com/articles/fr/can-you-restore-what-you-think-you-ve-backed-up/">
+<link rel="alternate" hreflang="en" href="https://straneko.com/articles/can-you-restore-what-you-think-you-ve-backed-up/">
+<link rel="alternate" hreflang="fr" href="https://straneko.com/articles/fr/can-you-restore-what-you-think-you-ve-backed-up/">
+<link rel="alternate" hreflang="x-default" href="https://straneko.com/articles/can-you-restore-what-you-think-you-ve-backed-up/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<meta property="og:title" content="Pouvez-vous restaurer ce que vous pensez avoir sauvegardé ?">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://straneko.com/articles/fr/can-you-restore-what-you-think-you-ve-backed-up/">
+<meta name="dcterms.created" content="2027-01-01">
+</head>
+<body>
+<header><nav><a class="brand" href="/">STRANEKO</a><div><a href="/fr/publications.html">Publications</a> · <a href="https://straneko.com/articles/can-you-restore-what-you-think-you-ve-backed-up/" hreflang="en" lang="en">EN</a></div></nav></header>
+<main><article>
+<div class="byline">Jalal C. El Alaoui · Straneko · <time datetime="2027-01-01">2027-01-01</time></div>
+<figure><img src="/assets/can-you-restore-what-you-think-you-ve-backed-up-fr.svg" alt="Exercice de restauration hypothétique : objectif métier de reprise 4 heures, durée de test 7 heures, écart 3 heures. Pas de mesure réelle." width="1200" height="630"></figure>
+<h1 id="pouvez-vous-restaurer-ce-que-vous-pensez-avoir-sauvegardé-">Pouvez-vous restaurer ce que vous pensez avoir sauvegardé ?</h1>
+<p>Une entreprise investit dans des infrastructures de sauvegarde. Chaque matin, le système de supervision indique que les traitements se sont terminés avec succès. C’est une information opérationnelle importante. Elle laisse cependant une question ouverte : après une interruption, l’entreprise peut-elle restaurer un service métier acceptable dans les limites de délai et de perte de données convenues avec le métier ?</p>
+<h2 id="distinguer-ce-qui-a-été-sauvegardé-de-ce-qui-a-été-restauré">Distinguer ce qui a été sauvegardé de ce qui a été restauré</h2>
+<p>Le guide NIST de planification de continuité décrit un ensemble coordonné de plans, de procédures et de moyens permettant de rétablir les systèmes, opérations et données après une perturbation. Les recommandations CISA et MS-ISAC préconisent de conserver des sauvegardes protégées, chiffrées et hors ligne, et de les tester régulièrement. Ces pratiques défensives sont importantes. Toutefois, la présence d’une sauvegarde ne prouve pas que toutes les dépendances et données d’un service peuvent être rétablies dans le bon ordre et dans les limites de ses objectifs.</p>
+<p>L’objectif de temps de reprise précise le délai acceptable pour restaurer un service dans un état défini. L’objectif de point de reprise désigne la perte de données admissible, exprimée sous forme de durée. Tous deux doivent être déterminés avec le responsable métier, et non uniquement par l’équipe infrastructure. La restauration d’une base peut être indispensable, mais le service peut rester indisponible si ses dépendances ne sont pas rétablies ou si les transactions ne peuvent pas être réconciliées.</p>
+<h2 id="un-objectif-non-atteint-fournit-une-information-utile">Un objectif non atteint fournit une information utile</h2>
+<p>Exemple hypothétique : un service possède un objectif métier de reprise de quatre heures. Un exercice isolé rétablit l’état fonctionnel requis après sept heures. L’écart est de trois heures. Ces chiffres sont illustratifs, pas des mesures réelles ni une affirmation concernant une interruption effective. Selon l’objectif retenu, l’exercice n’a pas respecté le délai. Il fournit néanmoins des informations précieuses : quelles dépendances ont retardé la reprise, si l’état des données était acceptable et si une refonte du chemin de restauration est nécessaire.</p>
+<p>Respecter le délai sans intégrité suffisante des données ne suffit pas. Une restauration complète des données qui laisse le service indisponible au-delà du délai métier révèle également un écart. Le conseil doit voir les deux dimensions et les conditions de l’exercice.</p>
+<h2 id="une-répétition-de-reprise-isolée">Une répétition de reprise isolée</h2>
+<p>Le responsable métier, l’équipe qualifiée de reprise et l’équipe de sécurité sélectionnent un service critique. Obtenez l’autorisation explicite d’un exercice strictement isolé, hors production, avec données synthétiques ou données de test protégées et autorisées, sans effet extérieur sur les clients. Définissez le délai acceptable, la fenêtre de perte de données admissible, les dépendances essentielles et une fiche de validation métier indépendante. Maintenez les protections opérationnelles : il ne s’agit pas d’un test destructif en production.</p>
+<p>L’équipe désignée restaure l’environnement représentatif à l’aide de la procédure de reprise déjà approuvée. Chronométrez depuis le point de départ convenu jusqu’au moment où le responsable confirme les fonctions essentielles et la réconciliation des données. Consignez les dépendances manquantes, le délai, l’état des données et les exceptions, sans exposer de secrets ni de configurations de secours privées. Interrompez l’exercice au premier effet inattendu dangereux.</p>
+<table>
+<thead>
+<tr>
+<th>Fiche de preuve de reprise</th>
+<th>À renseigner</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Service, conditions du test et responsable</td>
+<td></td>
+</tr>
+<tr>
+<td>Objectifs convenus de délai et de perte de données</td>
+<td></td>
+</tr>
+<tr>
+<td>Début et heure de validation fonctionnelle</td>
+<td></td>
+</tr>
+<tr>
+<td>Contrôle représentatif des données et réconciliation</td>
+<td></td>
+</tr>
+<tr>
+<td>Exceptions non résolues et limites de sécurité</td>
+<td></td>
+</tr>
+<tr>
+<td>Écart, responsable de correction et date du nouveau test</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Un critère possible est le fonctionnement essentiel vérifié dans le délai approuvé, la réconciliation dans la fenêtre de perte de données admise, aucune exception critique non résolue et aucun impact non autorisé en production. Les échecs exigent une correction et une répétition, pas une modification des seuils pour fabriquer une réussite. Un exercice limité n’établit pas la capacité de reprise pour tous les sinistres ; les exercices doivent refléter plusieurs conditions de perturbation et l’analyse des risques.</p>
+<p>Les dirigeants doivent distinguer les rapports de préparation d’une capacité démontrée. La preuve de continuité n’est pas seulement l’existence d’une sauvegarde, mais la possibilité de retrouver un état de service acceptable dans des conditions définies.</p>
+<p><strong>Question :</strong> quand votre entreprise a-t-elle démontré pour la dernière fois qu’un service métier critique, et pas seulement des fichiers, pouvait être restauré dans ses objectifs convenus ?</p>
+<h2 id="références">Références</h2>
+<ul>
+<li>NIST CSRC, Contingency planning : https://csrc.nist.gov/Topics/Security-and-Privacy/security-programs-and-operations/contingency-planning</li>
+<li>CISA/MS-ISAC, Ransomware Guide : https://www.cisa.gov/sites/default/files/publications/CISA_MS-ISAC_Ransomware%20Guide_S508C_.pdf</li>
+</ul>
+<p>Jalal C. El Alaoui — Straneko.</p>
+</article></main>
+<script src="/assets/analytics.js" defer></script>
+</body>
+</html>

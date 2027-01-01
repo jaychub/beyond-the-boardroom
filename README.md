@@ -75,3 +75,7 @@ Explicit bootstrap request submits all current canonical sitemap URLs only after
 ## Publications — 2027-01-01
 - [When the KPI Improves, Did the Business Improve?](https://straneko.com/articles/when-the-kpi-improves-did-the-business-improve/) (en)
 - [Quand le KPI progresse, le résultat métier progresse-t-il ?](https://straneko.com/articles/fr/when-the-kpi-improves-did-the-business-improve/) (fr)
+
+## Publications — 2027-01-01
+- [Can You Restore What You Think You've Backed Up?](https://straneko.com/articles/can-you-restore-what-you-think-you-ve-backed-up/) (en)
+- [Pouvez-vous restaurer ce que vous pensez avoir sauvegardé ?](https://straneko.com/articles/fr/can-you-restore-what-you-think-you-ve-backed-up/) (fr)

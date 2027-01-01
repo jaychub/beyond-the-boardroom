@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Can You Restore What You Think You&#x27;ve Backed Up? | Straneko</title>
+<link rel="canonical" href="https://straneko.com/articles/can-you-restore-what-you-think-you-ve-backed-up/">
+<link rel="alternate" hreflang="en" href="https://straneko.com/articles/can-you-restore-what-you-think-you-ve-backed-up/">
+<link rel="alternate" hreflang="fr" href="https://straneko.com/articles/fr/can-you-restore-what-you-think-you-ve-backed-up/">
+<link rel="alternate" hreflang="x-default" href="https://straneko.com/articles/can-you-restore-what-you-think-you-ve-backed-up/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<meta property="og:title" content="Can You Restore What You Think You&#x27;ve Backed Up?">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://straneko.com/articles/can-you-restore-what-you-think-you-ve-backed-up/">
+<meta name="dcterms.created" content="2027-01-01">
+</head>
+<body>
+<header><nav><a class="brand" href="/">STRANEKO</a><div><a href="/publications.html">Publications</a> · <a href="https://straneko.com/articles/fr/can-you-restore-what-you-think-you-ve-backed-up/" hreflang="fr" lang="fr">FR</a></div></nav></header>
+<main><article>
+<div class="byline">Jalal C. El Alaoui · Straneko · <time datetime="2027-01-01">2027-01-01</time></div>
+<figure><img src="/assets/can-you-restore-what-you-think-you-ve-backed-up-en.svg" alt="Hypothetical restoration exercise: business recovery objective 4 hours; tested recovery duration 7 hours. Gap 3 hours. Not measured." width="1200" height="630"></figure>
+<h1 id="can-you-restore-what-you-think-youve-backed-up">Can You Restore What You Think You've Backed Up?</h1>
+<p>An organisation invests in backup infrastructure. Every morning, the monitoring system reports that jobs completed successfully. That is important operational information, but it leaves a different question open: after an interruption, could the organisation restore an acceptable business service within the time and data-loss limits the business has agreed?</p>
+<h2 id="separate-what-was-saved-from-what-was-recovered">Separate what was saved from what was recovered</h2>
+<p>NIST contingency planning guidance describes coordinated plans, procedures and measures to recover information systems, operations and data after disruption. CISA and MS-ISAC guidance recommends maintaining protected offline encrypted backups and testing them regularly. These are important defensive practices. Simply having a backup, however, does not establish that all application dependencies and data needed for a particular service can be restored in the right order or within its objectives.</p>
+<p>A recovery time objective specifies the acceptable time to restore a service to a defined state. A recovery point objective specifies the tolerable amount of data loss measured in time. Both should be determined with the business owner, not solely by the storage or infrastructure team. Restoration of a database may be necessary, but the business service may remain unavailable if its dependencies cannot be brought back or transactions cannot be reconciled.</p>
+<h2 id="a-failed-objective-is-useful-evidence">A failed objective is useful evidence</h2>
+<p>Hypothetical example: a service has a business-approved four-hour recovery time objective. An isolated exercise restores the required functional state after seven hours. The gap is three hours. These figures are illustrative, not a measured result or a claim about real service interruptions. Under the proposed objective, the exercise did not meet its timing gate. It still provides valuable information: which dependencies delayed recovery, whether the data state was acceptable, and whether the team needs a redesigned recovery path.</p>
+<p>A recovery time met without appropriate data integrity is also insufficient. Conversely, a complete data restoration that leaves the service unavailable beyond the business limit is a gap. The board should see both dimensions together, along with the conditions under which the exercise occurred.</p>
+<h2 id="an-isolated-recovery-rehearsal">An isolated recovery rehearsal</h2>
+<p>The business owner, qualified recovery team and security team choose one critical service. Obtain explicit approval for a strictly isolated non-production exercise, with synthetic or authorised protected test data and no customer-facing side effects. Define the acceptable elapsed time and permitted data-loss window, essential dependencies and an independent business acceptance checklist. Keep normal operational safeguards intact; this is not a live destructive test.</p>
+<p>Have the designated recovery team restore the representative environment using its existing approved recovery procedure. Start timing from the agreed exercise initiation, end when the service owner confirms essential functionality and the records reconcile. Record missing dependencies, elapsed time, data state and exceptions, without exposing secrets or private recovery configurations. Stop the exercise on any unsafe unexpected effect.</p>
+<table>
+<thead>
+<tr>
+<th>Recovery evidence worksheet</th>
+<th>Record</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Service, test conditions and accountable owner</td>
+<td></td>
+</tr>
+<tr>
+<td>Agreed recovery time and data-loss objectives</td>
+<td></td>
+</tr>
+<tr>
+<td>Exercise start and verified functional state time</td>
+<td></td>
+</tr>
+<tr>
+<td>Representative data check and reconciliation result</td>
+<td></td>
+</tr>
+<tr>
+<td>Unresolved exceptions and safety boundaries</td>
+<td></td>
+</tr>
+<tr>
+<td>Gap, remediation owner and retest date</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>A possible gate is verified essential function within the approved time, data-state reconciliation within the agreed recovery point, no unresolved critical exception and no unauthorised production impact. Failed tests require remediation and repetition, not a revised threshold to manufacture a success. A limited exercise cannot establish recovery from every disaster scenario; exercises should reflect differing disruption conditions and the organisation's risk assessment.</p>
+<p>Leadership should distinguish readiness reports from demonstrated capability. The evidence of continuity is not that the backup exists but that an acceptable service state can be restored under defined conditions.</p>
+<p><strong>Question:</strong> when did your organisation last demonstrate that a critical business service, not just a set of files, could be recovered within its agreed objectives?</p>
+<h2 id="references">References</h2>
+<ul>
+<li>NIST CSRC, Contingency planning: https://csrc.nist.gov/Topics/Security-and-Privacy/security-programs-and-operations/contingency-planning</li>
+<li>CISA/MS-ISAC, Ransomware Guide: https://www.cisa.gov/sites/default/files/publications/CISA_MS-ISAC_Ransomware%20Guide_S508C_.pdf</li>
+</ul>
+<p>Jalal C. El Alaoui — Straneko.</p>
+</article></main>
+<script src="/assets/analytics.js" defer></script>
+</body>
+</html>
