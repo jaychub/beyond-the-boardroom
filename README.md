@@ -63,3 +63,7 @@ Explicit bootstrap request submits all current canonical sitemap URLs only after
 ## Publications — 2026-12-31
 - [Industrializing Unnecessary Work](https://straneko.com/articles/industrializing-unnecessary-work/) (en)
 - [Industrialiser le travail inutile](https://straneko.com/articles/fr/industrializing-unnecessary-work/) (fr)
+
+## Publications — 2027-01-01
+- [When AI Audits AI, Who Audits the Evidence?](https://straneko.com/articles/when-ai-audits-ai-who-audits-the-evidence/) (en)
+- [Quand l’IA audite l’IA, qui vérifie les preuves ?](https://straneko.com/articles/fr/when-ai-audits-ai-who-audits-the-evidence/) (fr)

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>When AI Audits AI, Who Audits the Evidence? | Straneko</title>
+<link rel="canonical" href="https://straneko.com/articles/when-ai-audits-ai-who-audits-the-evidence/">
+<link rel="alternate" hreflang="en" href="https://straneko.com/articles/when-ai-audits-ai-who-audits-the-evidence/">
+<link rel="alternate" hreflang="fr" href="https://straneko.com/articles/fr/when-ai-audits-ai-who-audits-the-evidence/">
+<link rel="alternate" hreflang="x-default" href="https://straneko.com/articles/when-ai-audits-ai-who-audits-the-evidence/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<meta property="og:title" content="When AI Audits AI, Who Audits the Evidence?">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://straneko.com/articles/when-ai-audits-ai-who-audits-the-evidence/">
+<meta name="dcterms.created" content="2027-01-01">
+</head>
+<body>
+<header><nav><a class="brand" href="/">STRANEKO</a><div><a href="/publications.html">Publications</a> · <a href="https://straneko.com/articles/fr/when-ai-audits-ai-who-audits-the-evidence/" hreflang="fr" lang="fr">FR</a></div></nav></header>
+<main><article>
+<div class="byline">Jalal C. El Alaoui · Straneko · <time datetime="2027-01-01">2027-01-01</time></div>
+<figure><img src="/assets/when-ai-audits-ai-who-audits-the-evidence-en.svg" alt="Agreement is not evidence. Hypothetical defect detection among ten deliberately flawed cases: AI review alone 6/10, with independent evidence checks 9/10. Not measured." width="1200" height="630"></figure>
+<h1 id="when-ai-audits-ai-who-audits-the-evidence">When AI Audits AI, Who Audits the Evidence?</h1>
+<p>An AI-generated executive report arrives on a Friday afternoon. A second AI checks it and declares it sound. A third agrees. Is the organisation now three times better protected against error?</p>
+<p>Not necessarily. An oversight process is only as valuable as the failures it can detect. Adding reviewers that interpret the same weak evidence may produce agreement without establishing that a conclusion is true.</p>
+<h2 id="separate-the-reviewer-from-the-proof">Separate the reviewer from the proof</h2>
+<p>Models can be useful reviewers. They can identify ambiguous requirements, compare alternatives, flag inconsistencies and suggest tests. In a 2023 study introducing MT-Bench and Chatbot Arena, Zheng and colleagues found that strong language-model judges could approximate human preferences with over 80% agreement in the settings studied. They also identified biases related to position, verbosity and self-enhancement. That agreement result is about preference evaluation, not an error-detection guarantee for your enterprise.</p>
+<p>A 2024 study by Shi and colleagues systematically examined position bias in model judges and found variation across judges and tasks. The implication is not that model oversight is useless. It is that the oversight itself must be tested for the task you intend it to perform.</p>
+<p>The NIST AI Risk Management Framework recommends rigorous assessment and notes that independent review can help address bias and conflicts. Independence should mean more than changing the name of a reviewer.</p>
+<p>For executives, the distinction is between three levels of assurance:</p>
+<ul>
+<li><strong>Opinion:</strong> a reviewer considers the answer plausible.</li>
+<li><strong>Challenge:</strong> a reviewer tries to find a specific reason why it might be wrong.</li>
+<li><strong>Verification:</strong> a claim is checked against evidence outside the answer itself, such as an authoritative source, an independently calculated total, a contract clause or a test with a known expected outcome.</li>
+</ul>
+<p>All three are useful. They do not grant the same level of confidence.</p>
+<p>Consider a procurement report claiming a quote is 12% below a benchmark. An AI reviewer can flag the definition of the benchmark. But a recalculation from the approved quotations can establish whether the arithmetic is right. Neither can establish that the quotations are comparable if the underlying delivery terms differ. The appropriate check depends on the claim, not on the reviewer’s confidence.</p>
+<h2 id="make-assurance-measurable">Make assurance measurable</h2>
+<p>Suppose a team adds an AI reviewer to an existing process.</p>
+<p><strong>Hypothetical data:</strong> among 10 deliberately flawed test cases, a model-only reviewer identifies 6; an evidence-checked workflow identifies 9. In this illustrative scenario, defect detection rises from 60% to 90%. These are invented values to explain the metric, not results from an AI experiment. A second measure is essential: how many correctly prepared reports were mistakenly rejected? Without that, a reviewer that rejects everything could appear excellent.</p>
+<p>The stronger workflow may also take longer. The relevant business decision is therefore not simply whether to add AI reviewers, but whether verified improvement justifies the effort and whether residual errors remain acceptable for the intended risk.</p>
+<h2 id="a-small-audit-of-the-audit-exercise">A small audit-of-the-audit exercise</h2>
+<p>Use a fixed, non-confidential set of 20 representative documents: 10 with independently confirmed defects (including calculation, missing evidence and context errors) and 10 without those defects. Keep the answer key hidden from the reviewers. Freeze the source material, tasks and acceptance criteria before running the pilot.</p>
+<p>Compare two workflows:</p>
+<ol type="1">
+<li>Baseline: an AI reviews each output with the current review prompt.</li>
+<li>Alternative: an AI reviews the same output but must name the evidence needed for each material assertion; an independent check confirms or refutes that evidence, and unverifiable assertions are escalated to the accountable owner.</li>
+</ol>
+<p>Keep the evidence available to both workflows and use blind document identifiers, randomised order and fresh review contexts. Record defect detection, false alarms and total review minutes, including human escalations. If a judge compares alternatives, reverse their presentation order and record reversals rather than averaging them away.</p>
+<p><strong>Reusable worksheet</strong></p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Record</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Case identifier and risk</td>
+<td></td>
+</tr>
+<tr>
+<td>Known defect, if any (answer key)</td>
+<td></td>
+</tr>
+<tr>
+<td>Baseline verdict and minutes</td>
+<td></td>
+</tr>
+<tr>
+<td>Alternative verdict and minutes</td>
+<td></td>
+</tr>
+<tr>
+<td>Independent evidence / expected outcome</td>
+<td></td>
+</tr>
+<tr>
+<td>False alarm or missed defect</td>
+<td></td>
+</tr>
+<tr>
+<td>Owner and release decision</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Example of a proposed pilot gate: detect at least 2 additional defects out of 10, introduce no additional false alarms on the 10 clean cases, and remain within a review-time limit agreed with the process owner in advance. If the alternative fails any gate, investigate rather than broaden deployment. Repeat on unseen cases and monitor real operational errors before making a production claim. This small pilot cannot estimate rare-error risk reliably; selection bias, changing models, ambiguous ground truth and reviewer access to evidence are important limitations.</p>
+<p>For consequential approvals, keep the accountable human decision-maker and existing audit obligations in place. A model review can prioritise the investigation; it is not an independent certification.</p>
+<p>The same principle applies to a board reviewing an AI strategy: ask for the documented error-detection exercise and the conditions under which a claim can fail, not only the number of reviewers or their consensus score.</p>
+<p><strong>The question:</strong> what evidence would make your AI auditor change its mind?</p>
+<h2 id="references">References</h2>
+<ul>
+<li>Zheng et al. (2023), Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena: https://arxiv.org/abs/2306.05685</li>
+<li>Shi et al. (2024), Judging the Judges: A Systematic Study of Position Bias in LLM-as-a-Judge: https://arxiv.org/abs/2406.07791</li>
+<li>NIST (2023), Artificial Intelligence Risk Management Framework (AI RMF 1.0), section 5.3: https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf</li>
+</ul>
+<p>Jalal C. El Alaoui — Straneko.</p>
+</article></main>
+<script src="/assets/analytics.js" defer></script>
+</body>
+</html>
