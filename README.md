@@ -71,3 +71,7 @@ Explicit bootstrap request submits all current canonical sitemap URLs only after
 ## Publications — 2027-01-01
 - [What Does a Correct AI Answer Cost?](https://straneko.com/articles/what-does-a-correct-ai-answer-cost/) (en)
 - [Combien coûte une réponse IA correcte ?](https://straneko.com/articles/fr/what-does-a-correct-ai-answer-cost/) (fr)
+
+## Publications — 2027-01-01
+- [When the KPI Improves, Did the Business Improve?](https://straneko.com/articles/when-the-kpi-improves-did-the-business-improve/) (en)
+- [Quand le KPI progresse, le résultat métier progresse-t-il ?](https://straneko.com/articles/fr/when-the-kpi-improves-did-the-business-improve/) (fr)
