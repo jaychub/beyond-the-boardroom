@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Combien coûte une réponse IA correcte ? | Straneko</title>
+<link rel="canonical" href="https://straneko.com/articles/fr/what-does-a-correct-ai-answer-cost/">
+<link rel="alternate" hreflang="en" href="https://straneko.com/articles/what-does-a-correct-ai-answer-cost/">
+<link rel="alternate" hreflang="fr" href="https://straneko.com/articles/fr/what-does-a-correct-ai-answer-cost/">
+<link rel="alternate" hreflang="x-default" href="https://straneko.com/articles/what-does-a-correct-ai-answer-cost/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<meta property="og:title" content="Combien coûte une réponse IA correcte ?">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://straneko.com/articles/fr/what-does-a-correct-ai-answer-cost/">
+<meta name="dcterms.created" content="2027-01-01">
+</head>
+<body>
+<header><nav><a class="brand" href="/">STRANEKO</a><div><a href="/fr/publications.html">Publications</a> · <a href="https://straneko.com/articles/what-does-a-correct-ai-answer-cost/" hreflang="en" lang="en">EN</a></div></nav></header>
+<main><article>
+<div class="byline">Jalal C. El Alaoui · Straneko · <time datetime="2027-01-01">2027-01-01</time></div>
+<figure><img src="/assets/what-does-a-correct-ai-answer-cost-fr.svg" alt="Comparaison hypothétique : 2,00 unités par cas validé pour A (100 unités, 50 cas), 1,50 pour B (120 unités, 80 cas). Pas de mesure réelle." width="1200" height="630"></figure>
+<h1 id="combien-coûte-une-réponse-ia-correcte-">Combien coûte une réponse IA correcte ?</h1>
+<p>Un dirigeant reçoit deux propositions de déploiement de l’intelligence artificielle. La première met en avant un prix par requête faible. La seconde inclut un processus de revue et un modèle opérationnel plus coûteux. Laquelle crée le plus de valeur ? Aucun tarif ne suffit à répondre. L’entreprise achète une décision fiable, un dossier traité ou un document exploitable, et non un flux de texte généré.</p>
+<h2 id="changer-le-dénominateur">Changer le dénominateur</h2>
+<p>Prenons le coût complet de chaque parcours : inférence, revue humaine, nouvelles tentatives, corrections, travail repris manuellement et exceptions non résolues. Une réponse rapide n’est utile que si elle atteint l’objectif prévu. Le responsable métier doit définir à l’avance les critères d’acceptation : exactitude, contrôles requis, délais et erreurs admissibles. Une erreur critique ne représente pas simplement un coût supplémentaire ; elle peut rendre le parcours inacceptable.</p>
+<p>Cette distinction importe particulièrement lorsqu’on compare des modèles. FrugalGPT, publié en prépublication en 2023, examine des stratégies pour améliorer le compromis entre coût et performance des modèles de langage. RouteLLM, présenté à ICLR 2025, évalue la sélection de modèles sur des références publiques et rapporte, dans certains cas, une réduction des coûts à qualité comparable sur ces tests. Ces travaux justifient une expérimentation, sans garantir d’économies ou de résultats pour une entreprise particulière. Tarifs, nature des tâches, critères de réussite et besoin de revue humaine influencent le résultat.</p>
+<h2 id="le-système-le-plus-cher-peut-être-le-plus-économique">Le système le plus cher peut être le plus économique</h2>
+<p>Imaginons deux parcours traitant chacun 100 cas comparables. Toutes les valeurs sont des unités de coût hypothétiques, et non des mesures d’un déploiement réel. Le parcours A coûte 100 unités, revue et corrections incluses ; 50 résultats satisfont aux critères fixés. Le parcours B coûte 120 unités et 80 résultats sont validés. Le coût par cas accepté est de 2,00 pour A et de 1,50 pour B. B coûte globalement 20 % de plus, mais 25 % de moins par résultat validé, tout en livrant 30 résultats supplémentaires.</p>
+<p>Cet exemple ne recommande pas un modèle plus coûteux. Un outil déterministe, un modèle plus simple ou un traitement manuel pourrait l’emporter dans une vraie comparaison. Seules les données permettent de conclure. Il faut aussi indiquer combien de cas restent non résolus, comment ils seront traités et si des erreurs critiques échappent au dispositif. Un ratio peut masquer un risque inacceptable ou une préférence pour les cas faciles.</p>
+<h2 id="une-expérimentation-de-deux-semaines-pour-le-dsi-et-le-métier">Une expérimentation de deux semaines pour le DSI et le métier</h2>
+<p>Sélectionnez 100 cas anonymisés ou synthétiques, représentatifs des tâches courantes, ambiguës et à forts enjeux. Figez les réponses attendues, les résultats admissibles et les seuils de risque. Comparez le parcours actuel à une alternative crédible avec les mêmes entrées et des évaluateurs indépendants. Randomisez l’ordre et masquez l’origine des résultats aux évaluateurs. Enregistrez les ressources réellement utilisées dans une monnaie ou des unités de coût cohérentes. Si certains coûts sont estimés, signalez-le et vérifiez la sensibilité à plusieurs taux horaires plausibles.</p>
+<p>Utilisez une fiche, une ligne par cas et par parcours :</p>
+<table>
+<thead>
+<tr>
+<th>Donnée</th>
+<th>À renseigner</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Identifiant, catégorie et niveau de risque</td>
+<td></td>
+</tr>
+<tr>
+<td>Parcours et version</td>
+<td></td>
+</tr>
+<tr>
+<td>Inférence et autres coûts directs</td>
+<td></td>
+</tr>
+<tr>
+<td>Minutes de revue, correction et nouvelles tentatives</td>
+<td></td>
+</tr>
+<tr>
+<td>Accepté, rejeté ou non résolu</td>
+<td></td>
+</tr>
+<tr>
+<td>Motif, erreur critique et escalade</td>
+<td></td>
+</tr>
+<tr>
+<td>Délai de bout en bout</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Calculez le coût total divisé par le nombre de résultats validés indépendamment ; publiez séparément le taux d’acceptation, les erreurs critiques, la latence médiane et les délais les plus longs. Sans résultat accepté, le ratio n’est pas défini et le parcours échoue. Fixez la règle de décision avant le test : par exemple, un coût par cas accepté inférieur, aucune hausse des erreurs critiques observées, un taux d’acceptation au moins égal à la référence et des délais acceptables. Un petit pilote ne démontre pas l’absence d’incidents rares ; réalisez des tests ciblés à forts enjeux puis suivez les résultats réels avant généralisation. En cas d’échec, corrigez ou écartez l’alternative, sans réécrire les critères.</p>
+<p>Les dirigeants devraient intégrer cette mesure à leur dossier d’investissement. La facture du modèle intéresse les achats ; le coût et la fiabilité du travail validé relèvent de la gouvernance opérationnelle.</p>
+<p><strong>Question :</strong> votre tableau de bord IA vous indique-t-il le prix d’une requête, ou celui d’un résultat correct et exploitable ?</p>
+<h2 id="références">Références</h2>
+<ul>
+<li>Chen, Zaharia et Zou (2023), FrugalGPT : https://arxiv.org/abs/2305.05176</li>
+<li>Ong et al. (ICLR, 2025), RouteLLM : https://proceedings.iclr.cc/paper_files/paper/2025/hash/5503a7c69d48a2f86fc00b3dc09de686-Abstract-Conference.html</li>
+</ul>
+<p>Jalal C. El Alaoui — Straneko.</p>
+</article></main>
+<script src="/assets/analytics.js" defer></script>
+</body>
+</html>

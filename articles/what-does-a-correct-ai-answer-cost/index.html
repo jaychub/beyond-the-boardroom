@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What Does a Correct AI Answer Cost? | Straneko</title>
+<link rel="canonical" href="https://straneko.com/articles/what-does-a-correct-ai-answer-cost/">
+<link rel="alternate" hreflang="en" href="https://straneko.com/articles/what-does-a-correct-ai-answer-cost/">
+<link rel="alternate" hreflang="fr" href="https://straneko.com/articles/fr/what-does-a-correct-ai-answer-cost/">
+<link rel="alternate" hreflang="x-default" href="https://straneko.com/articles/what-does-a-correct-ai-answer-cost/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<meta property="og:title" content="What Does a Correct AI Answer Cost?">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://straneko.com/articles/what-does-a-correct-ai-answer-cost/">
+<meta name="dcterms.created" content="2027-01-01">
+</head>
+<body>
+<header><nav><a class="brand" href="/">STRANEKO</a><div><a href="/publications.html">Publications</a> · <a href="https://straneko.com/articles/fr/what-does-a-correct-ai-answer-cost/" hreflang="fr" lang="fr">FR</a></div></nav></header>
+<main><article>
+<div class="byline">Jalal C. El Alaoui · Straneko · <time datetime="2027-01-01">2027-01-01</time></div>
+<figure><img src="/assets/what-does-a-correct-ai-answer-cost-en.svg" alt="Hypothetical cost per accepted case: workflow A 2.00 units (100 units, 50 accepted); B 1.50 units (120 units, 80 accepted). Not measured." width="1200" height="630"></figure>
+<h1 id="what-does-a-correct-ai-answer-cost">What Does a Correct AI Answer Cost?</h1>
+<p>An executive receives two proposals for deploying artificial intelligence. One emphasises a low price per request. The other includes a review process and a more expensive operating model. Which creates greater value? Neither price list answers the question. The organisation is buying a reliable decision, resolved case or usable document, not a stream of generated tokens.</p>
+<h2 id="change-the-denominator">Change the denominator</h2>
+<p>Consider the full cost of each workflow: inference, staff review, retries, corrections, work that must be completed manually and unresolved exceptions. A fast response is useful only if it meets the purpose for which it was generated. Ask the business owner to define acceptance in advance, including factual correctness, required controls, turnaround time and permissible errors. A critical error is not simply an inconvenient cost; it can disqualify the workflow.</p>
+<p>This distinction becomes especially important when comparing models. FrugalGPT, published as a preprint in 2023, investigates strategies to improve the cost-performance trade-off of language-model use. RouteLLM, presented at ICLR 2025, evaluates model selection against public benchmarks and reports cost reductions at comparable benchmark quality in some settings. These studies are reasons to test alternatives, not guarantees that a particular enterprise will save money or maintain quality. Prices, task distributions, success criteria and human review needs change the outcome.</p>
+<h2 id="the-more-expensive-system-can-be-more-economical">The more expensive system can be more economical</h2>
+<p>Imagine two workflows each processing 100 comparable cases. All figures are hypothetical cost units, not a measurement of any real AI deployment. Workflow A costs 100 units including its review and rework; 50 outcomes meet the predefined acceptance criteria. Workflow B costs 120 units and 80 meet those criteria. The cost per accepted case is 2.00 for A and 1.50 for B. B costs 20% more in aggregate but 25% less per accepted outcome, while producing 30 additional accepted cases.</p>
+<p>The example is not an endorsement of a more expensive model. A cheap deterministic tool, a smaller model or manual handling might win a real comparison. The only defensible conclusion comes from the evidence. The comparison must also report how many cases remain unresolved, what handling they require and whether any critical errors escape the workflow. A ratio can disguise unacceptable risk or a bias toward simple cases.</p>
+<h2 id="a-two-week-experiment-for-the-cio-and-process-owner">A two-week experiment for the CIO and process owner</h2>
+<p>Select 100 anonymised or synthetic cases representative of the work, including routine, ambiguous and high-consequence examples. Freeze the answer key, acceptable outcomes and risk thresholds. Compare the current workflow with a credible alternative using the same inputs and independent reviewers; use random order and prevent reviewers from learning which system produced which outcome. Record actual resource use in a consistent currency or internal cost units. If costs are estimates, label them and test the conclusion across plausible labour rates.</p>
+<p>Use a simple worksheet, one row per case in each workflow:</p>
+<table>
+<thead>
+<tr>
+<th>Input</th>
+<th>Record</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Case ID, category and risk tier</td>
+<td></td>
+</tr>
+<tr>
+<td>Workflow and version</td>
+<td></td>
+</tr>
+<tr>
+<td>Inference and other direct cost</td>
+<td></td>
+</tr>
+<tr>
+<td>Review, retry and correction minutes</td>
+<td></td>
+</tr>
+<tr>
+<td>Accepted, rejected or unresolved</td>
+<td></td>
+</tr>
+<tr>
+<td>Reason, critical error and escalation</td>
+<td></td>
+</tr>
+<tr>
+<td>End-to-end elapsed time</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>At the end, calculate total cost divided by independently accepted cases; report acceptance rate, critical errors and median and tail latency separately. Zero accepted outcomes means the ratio is undefined and the workflow fails the test. Agree a pilot decision rule before execution: for example, lower cost per accepted case, no increase in observed critical errors, acceptance at least equal to baseline and agreed latency limits met. A small pilot cannot establish the absence of rare failures; use high-risk targeted tests, then monitor real outcomes before scaling. If the alternative fails, change or reject it rather than rewriting the criteria.</p>
+<p>Leaders should make this measurement part of their business case. A model invoice is useful for procurement; the cost and reliability of accepted work belong to operational governance. The distinction moves the conversation from buying intelligence to buying outcomes that can be verified.</p>
+<p><strong>Question:</strong> does your AI investment dashboard tell you what a request costs, or what a correct, usable result costs?</p>
+<h2 id="references">References</h2>
+<ul>
+<li>Chen, Zaharia and Zou (2023), FrugalGPT: https://arxiv.org/abs/2305.05176</li>
+<li>Ong et al. (ICLR, 2025), RouteLLM: https://proceedings.iclr.cc/paper_files/paper/2025/hash/5503a7c69d48a2f86fc00b3dc09de686-Abstract-Conference.html</li>
+</ul>
+<p>Jalal C. El Alaoui — Straneko.</p>
+</article></main>
+<script src="/assets/analytics.js" defer></script>
+</body>
+</html>

@@ -67,3 +67,7 @@ Explicit bootstrap request submits all current canonical sitemap URLs only after
 ## Publications — 2027-01-01
 - [When AI Audits AI, Who Audits the Evidence?](https://straneko.com/articles/when-ai-audits-ai-who-audits-the-evidence/) (en)
 - [Quand l’IA audite l’IA, qui vérifie les preuves ?](https://straneko.com/articles/fr/when-ai-audits-ai-who-audits-the-evidence/) (fr)
+
+## Publications — 2027-01-01
+- [What Does a Correct AI Answer Cost?](https://straneko.com/articles/what-does-a-correct-ai-answer-cost/) (en)
+- [Combien coûte une réponse IA correcte ?](https://straneko.com/articles/fr/what-does-a-correct-ai-answer-cost/) (fr)
