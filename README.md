@@ -83,3 +83,7 @@ Explicit bootstrap request submits all current canonical sitemap URLs only after
 ## Publications — 2027-01-01
 - [How Many Teams Does One Software Change Need?](https://straneko.com/articles/how-many-teams-does-one-software-change-need/) (en)
 - [Combien d’équipes faut-il pour une modification logicielle ?](https://straneko.com/articles/fr/how-many-teams-does-one-software-change-need/) (fr)
+
+## Publications — 2027-01-01
+- [What Happens When Your Expert Leaves?](https://straneko.com/articles/what-happens-when-your-expert-leaves/) (en)
+- [Que se passe-t-il lorsque votre expert s’en va ?](https://straneko.com/articles/fr/what-happens-when-your-expert-leaves/) (fr)
