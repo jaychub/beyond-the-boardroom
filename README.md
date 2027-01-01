@@ -79,3 +79,7 @@ Explicit bootstrap request submits all current canonical sitemap URLs only after
 ## Publications — 2027-01-01
 - [Can You Restore What You Think You've Backed Up?](https://straneko.com/articles/can-you-restore-what-you-think-you-ve-backed-up/) (en)
 - [Pouvez-vous restaurer ce que vous pensez avoir sauvegardé ?](https://straneko.com/articles/fr/can-you-restore-what-you-think-you-ve-backed-up/) (fr)
+
+## Publications — 2027-01-01
+- [How Many Teams Does One Software Change Need?](https://straneko.com/articles/how-many-teams-does-one-software-change-need/) (en)
+- [Combien d’équipes faut-il pour une modification logicielle ?](https://straneko.com/articles/fr/how-many-teams-does-one-software-change-need/) (fr)

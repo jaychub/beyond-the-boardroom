@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How Many Teams Does One Software Change Need? | Straneko</title>
+<link rel="canonical" href="https://straneko.com/articles/how-many-teams-does-one-software-change-need/">
+<link rel="alternate" hreflang="en" href="https://straneko.com/articles/how-many-teams-does-one-software-change-need/">
+<link rel="alternate" hreflang="fr" href="https://straneko.com/articles/fr/how-many-teams-does-one-software-change-need/">
+<link rel="alternate" hreflang="x-default" href="https://straneko.com/articles/how-many-teams-does-one-software-change-need/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<meta property="og:title" content="How Many Teams Does One Software Change Need?">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://straneko.com/articles/how-many-teams-does-one-software-change-need/">
+<meta name="dcterms.created" content="2027-01-01">
+</head>
+<body>
+<header><nav><a class="brand" href="/">STRANEKO</a><div><a href="/publications.html">Publications</a> · <a href="https://straneko.com/articles/fr/how-many-teams-does-one-software-change-need/" hreflang="fr" lang="fr">FR</a></div></nav></header>
+<main><article>
+<div class="byline">Jalal C. El Alaoui · Straneko · <time datetime="2027-01-01">2027-01-01</time></div>
+<figure><img src="/assets/how-many-teams-does-one-software-change-need-en.svg" alt="Hypothetical comparable software changes: four coordination handoffs versus one, representing a diagnostic of dependency load, not measured results." width="1200" height="630"></figure>
+<h1 id="how-many-teams-does-one-software-change-need">How Many Teams Does One Software Change Need?</h1>
+<p>An organisation replaces an old technology stack and introduces new platforms, services and development tools. Yet a small business change still requires several teams to coordinate before production can be updated. Is the result a more modern architecture? Perhaps. Is it a more adaptable organisation? That needs evidence.</p>
+<h2 id="the-architecture-people-experience">The architecture people experience</h2>
+<p>A technical diagram describes components, interfaces and infrastructure. The teams experience another view of the same system: the approvals, dependencies, environments, tests and coordinated activities required to make a change safely. Some coordination is essential. Security, regulatory or operational controls may require another team to assess a material risk. The issue is not the existence of collaboration but the amount needed to change something that should be locally owned.</p>
+<p>DORA's guidance on loosely coupled teams describes the ability to make changes, test and deploy with substantial independence. It notes that this can be achieved with different technologies and that adopting a technical style alone does not guarantee the outcomes. Its continuous delivery guidance links organisational structure and architecture. These findings support assessing actual change capability rather than assuming it from a design label.</p>
+<h2 id="make-dependence-observable">Make dependence observable</h2>
+<p>Hypothetical example: two similar low-risk software changes require four coordination handoffs and one coordination handoff respectively. The values are invented, not measured data or a universal target. Define a handoff as a transfer of work or a dependency that requires another team's action before progress. The difference might reflect coupling, different governance requirements or unequal complexity. It does not by itself identify which change is better.</p>
+<p>Separate required review from avoidable delay. For example, independently validating a control is different from waiting for an unrelated service to release a compatible internal change. Reducing legitimate oversight merely to improve a handoff metric would make the measurement harmful.</p>
+<h2 id="trace-ten-actual-changes">Trace ten actual changes</h2>
+<p>Select ten recently completed low-risk changes to the same business service or ten representative synthetic changes. Group by comparable complexity, impact and control requirements. For each, record the steps from authorised request to verified outcome, including which team owns each step, how much time elapsed and why a handoff was needed. Identify one recurring, supposedly avoidable dependency and have the responsible architects and process owners propose a change in the interface, testing environment or ownership. Do not bypass required security or compliance checks; rehearse in a non-production setting.</p>
+<table>
+<thead>
+<tr>
+<th>Change trace worksheet</th>
+<th>Record</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Change ID, complexity and risk class</td>
+<td></td>
+</tr>
+<tr>
+<td>Owner and required controls</td>
+<td></td>
+</tr>
+<tr>
+<td>Each handoff and its purpose</td>
+<td></td>
+</tr>
+<tr>
+<td>Waiting time, implementation time and elapsed time</td>
+<td></td>
+</tr>
+<tr>
+<td>Verification outcome, rework and defects</td>
+<td></td>
+</tr>
+<tr>
+<td>Recurring dependency and improvement owner</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Compare before and after on another matched set. Agree the decision rule first: less avoidable coordination and shorter elapsed time, with no deterioration in required verification or observed defects. A small sample cannot prove that the design will work at scale or across every kind of change. Examine tail cases, shared resources, data consistency and support burden before broadening it. If the improvement moves effort to another team or creates a new risk, record that rather than declaring success.</p>
+<p>For executive teams, this reframes architectural modernisation as business adaptability. Ask technology leaders to demonstrate how a team can safely change the capability it owns. A system made of fashionable components but requiring a committee to alter routine behaviour may have modern infrastructure without modern change capability.</p>
+<p><strong>Question:</strong> which of your service team's routine changes could reveal more about its actual architecture than the architecture diagram?</p>
+<h2 id="references">References</h2>
+<ul>
+<li>DORA, Loosely coupled teams: https://dora.dev/capabilities/loosely-coupled-teams/</li>
+<li>DORA, Continuous delivery: https://dora.dev/capabilities/continuous-delivery/</li>
+</ul>
+<p>Jalal C. El Alaoui — Straneko.</p>
+</article></main>
+<script src="/assets/analytics.js" defer></script>
+</body>
+</html>

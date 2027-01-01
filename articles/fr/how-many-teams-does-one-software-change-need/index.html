@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Combien d’équipes faut-il pour une modification logicielle ? | Straneko</title>
+<link rel="canonical" href="https://straneko.com/articles/fr/how-many-teams-does-one-software-change-need/">
+<link rel="alternate" hreflang="en" href="https://straneko.com/articles/how-many-teams-does-one-software-change-need/">
+<link rel="alternate" hreflang="fr" href="https://straneko.com/articles/fr/how-many-teams-does-one-software-change-need/">
+<link rel="alternate" hreflang="x-default" href="https://straneko.com/articles/how-many-teams-does-one-software-change-need/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<meta property="og:title" content="Combien d’équipes faut-il pour une modification logicielle ?">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://straneko.com/articles/fr/how-many-teams-does-one-software-change-need/">
+<meta name="dcterms.created" content="2027-01-01">
+</head>
+<body>
+<header><nav><a class="brand" href="/">STRANEKO</a><div><a href="/fr/publications.html">Publications</a> · <a href="https://straneko.com/articles/how-many-teams-does-one-software-change-need/" hreflang="en" lang="en">EN</a></div></nav></header>
+<main><article>
+<div class="byline">Jalal C. El Alaoui · Straneko · <time datetime="2027-01-01">2027-01-01</time></div>
+<figure><img src="/assets/how-many-teams-does-one-software-change-need-fr.svg" alt="Deux modifications logicielles comparables dans un exemple hypothétique : quatre transmissions de coordination contre une. Pas de mesure réelle." width="1200" height="630"></figure>
+<h1 id="combien-déquipes-faut-il-pour-une-modification-logicielle-">Combien d’équipes faut-il pour une modification logicielle ?</h1>
+<p>Une entreprise remplace son ancienne infrastructure et adopte de nouvelles plateformes, de nouveaux services et de nouveaux outils de développement. Pourtant, une petite modification métier nécessite toujours la coordination de plusieurs équipes avant mise en production. L’architecture est-elle plus moderne ? Peut-être. L’organisation est-elle devenue plus adaptable ? Il faut le démontrer.</p>
+<h2 id="larchitecture-vécue-par-les-équipes">L’architecture vécue par les équipes</h2>
+<p>Un schéma technique décrit les composants, interfaces et infrastructures. Les équipes vivent une autre représentation du système : les validations, dépendances, environnements, tests et actions coordonnées nécessaires à une modification sûre. Une partie de cette coordination est indispensable. Des contrôles de sécurité, réglementaires ou opérationnels peuvent nécessiter l’évaluation d’un risque significatif par une autre équipe. La question n’est pas l’existence de la collaboration, mais la quantité requise pour modifier un élément qui devrait relever d’une responsabilité locale.</p>
+<p>Le guide DORA sur les équipes faiblement couplées décrit la capacité à modifier, tester et déployer avec une forte autonomie. Il souligne que cet objectif peut être atteint avec différentes technologies, sans être garanti par un style technique particulier. Son guide de livraison continue relie la structure organisationnelle à l’architecture. Ces éléments invitent à évaluer la capacité réelle de changement plutôt qu’à l’inférer d’une étiquette de conception.</p>
+<h2 id="rendre-la-dépendance-observable">Rendre la dépendance observable</h2>
+<p>Exemple hypothétique : deux modifications logicielles comparables et à faible risque nécessitent respectivement quatre transmissions de coordination et une seule. Ces valeurs sont inventées, pas des mesures réelles ni une cible universelle. Une transmission désigne un passage de travail ou une dépendance exigeant une intervention d’une autre équipe avant de continuer. L’écart peut refléter le couplage, des obligations de gouvernance ou une complexité différente. Il ne permet pas à lui seul de juger quelle modification est meilleure.</p>
+<p>Distinguez la revue nécessaire de l’attente évitable. Valider indépendamment un contrôle diffère de l’attente d’un déploiement interne compatible dans un service sans lien direct avec la modification. Éliminer une surveillance légitime pour améliorer le chiffre des transmissions rendrait l’indicateur nuisible.</p>
+<h2 id="retracer-dix-modifications-réelles">Retracer dix modifications réelles</h2>
+<p>Sélectionnez dix modifications récentes et à faible risque du même service métier, ou dix modifications synthétiques représentatives. Regroupez-les par complexité, impact et exigences de contrôle comparables. Pour chacune, consignez les étapes de la demande autorisée au résultat vérifié : responsable, temps écoulé et motif de chaque transmission. Identifiez une dépendance récurrente supposée évitable et demandez aux architectes et responsables de processus de proposer une modification d’interface, d’environnement de test ou de responsabilité. Ne contournez aucun contrôle de sécurité ou de conformité ; répétez en environnement hors production.</p>
+<table>
+<thead>
+<tr>
+<th>Fiche de traçage d’une modification</th>
+<th>À renseigner</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Identifiant, complexité et risque</td>
+<td></td>
+</tr>
+<tr>
+<td>Responsable et contrôles obligatoires</td>
+<td></td>
+</tr>
+<tr>
+<td>Chaque transmission et sa finalité</td>
+<td></td>
+</tr>
+<tr>
+<td>Attente, réalisation et délai total</td>
+<td></td>
+</tr>
+<tr>
+<td>Résultat de vérification, reprises et défauts</td>
+<td></td>
+</tr>
+<tr>
+<td>Dépendance récurrente et responsable de l’amélioration</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Comparez avant et après sur un autre ensemble apparié. Fixez d’abord le critère : moins de coordination évitable et un délai inférieur, sans dégradation des vérifications obligatoires ni hausse des défauts observés. Un petit échantillon ne prouve pas que la conception fonctionne à grande échelle ou pour tous les changements. Examinez les cas extrêmes, ressources partagées, cohérence des données et charge de support. Si l’amélioration déplace le travail vers une autre équipe ou crée un risque, consignez-le au lieu de déclarer une réussite.</p>
+<p>Pour les dirigeants, cette approche transforme la modernisation architecturale en une question d’adaptabilité métier. Demandez aux responsables technologiques de montrer comment une équipe peut modifier en toute sécurité la capacité dont elle est responsable. Une infrastructure moderne qui exige un comité pour modifier un comportement courant ne garantit pas une capacité de changement moderne.</p>
+<p><strong>Question :</strong> quelle modification courante de votre équipe révélerait davantage sur son architecture réelle que le schéma d’architecture ?</p>
+<h2 id="références">Références</h2>
+<ul>
+<li>DORA, Loosely coupled teams : https://dora.dev/capabilities/loosely-coupled-teams/</li>
+<li>DORA, Continuous delivery : https://dora.dev/capabilities/continuous-delivery/</li>
+</ul>
+<p>Jalal C. El Alaoui — Straneko.</p>
+</article></main>
+<script src="/assets/analytics.js" defer></script>
+</body>
+</html>
